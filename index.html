@@ -74,6 +74,8 @@
     .navdd.open .navdd-menu { display: block; }
     .navdd-sep { padding: 9px 14px 3px; font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #1B4332; border-top: 1px solid #EEF2F6; }
     .navdd-sep:first-child { border-top: 0; }
+    .navdd-menu a.navdd-sep { display: block; padding: 9px 14px 3px; font-size: 10px; color: #1B4332; }
+    .navdd-menu a.navdd-sep:hover { background: transparent; text-decoration: underline; }
     .navdd-menu a.navdd-in { padding-left: 22px; }
     .navdd-menu { max-height: 80vh; overflow-y: auto; }
     .navdd-caret { display: inline-block; margin-left: 4px; font-size: 9px; opacity: .6; }
@@ -176,27 +178,14 @@
               <div class="font-mono-tech text-[11px] text-muted mt-0.5 whitespace-nowrap">Corso Duca degli Abruzzi 27, 10129 - Torino</div>
             </div>
           </div>
+          <p class="text-sm text-muted leading-relaxed text-justify mb-3">
+            Proprietà di prestigio nella parte nord del centro storico di Novara, direttamente davanti alla <strong class="text-ink">Basilica di San Gaudenzio</strong>. Il progetto la riconverte in <strong class="text-ink">residenze</strong>: <strong class="text-ink">14 appartamenti</strong> nell'edificio principale su <strong class="text-ink">Via San Gaudenzio</strong>, ognuno con la sua cantina, distribuiti tra piano terreno, primo e secondo piano.
+          </p>
           <p class="text-sm text-muted leading-relaxed text-justify mb-6">
-            Proprietà immobiliare di prestigio situata nella parte nord del centro storico di Novara, direttamente davanti alla <strong class="text-ink">Basilica di San Gaudenzio</strong>. Lo stabile si sviluppa in <strong class="text-ink">due edifici confinanti</strong>: uno su <strong class="text-ink">Via San Gaudenzio</strong> (accessi 19/21) con due piani seminterrati, piano terreno, primo, secondo e terzo piano, e uno su <strong class="text-ink">Via Pier Lombardo</strong> con piano seminterrato, piano terreno e primo piano. Racchiude <strong class="text-ink">2 cortili interni privati</strong> e sviluppa <span class="font-mono-tech text-brand font-semibold">4.704 mq</span> di superficie lorda.
+            Completa la proprietà l'edificio confinante su <strong class="text-ink">Via Pier Lombardo</strong>, a cui si accede dall'androne di Via San Gaudenzio: i suoi appartamenti sono in definizione. I due edifici si affacciano su <strong class="text-ink">2 cortili interni privati</strong>.
           </p>
         </div>
-        <div class="grid grid-cols-2 sm:grid-cols-4 border border-line bg-pearl">
-          <div class="p-3 border-b sm:border-b-0 border-r border-line">
-            <div class="font-mono-tech text-[10px] uppercase text-muted whitespace-nowrap">Superficie lorda</div>
-            <div class="font-mono-tech text-base font-semibold text-brand whitespace-nowrap">4.704 mq</div>
-          </div>
-          <div class="p-3 border-b sm:border-b-0 sm:border-r border-line">
-            <div class="font-mono-tech text-[10px] uppercase text-muted whitespace-nowrap">Sviluppo</div>
-            <div class="font-mono-tech text-sm font-semibold text-ink whitespace-nowrap">2 Edifici</div>
-          </div>
-          <div class="p-3 border-r border-line">
-            <div class="font-mono-tech text-[10px] uppercase text-muted whitespace-nowrap">Canone Attuale</div>
-            <div class="font-mono-tech text-base font-semibold text-brand whitespace-nowrap">454.949 €</div>
-          </div>
-          <div class="p-3">
-            <div class="font-mono-tech text-[10px] uppercase text-muted whitespace-nowrap">IMU Annua</div>
-            <div class="font-mono-tech text-base font-semibold text-ink whitespace-nowrap">49.936 €</div>
-          </div>
+      </div>
         </div>
       </div>
 
@@ -233,7 +222,7 @@
           <div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-1.5">01 / L'Immobile — Posizione, Complesso Immobiliare, Punti di Forza & Galleria</div>
           <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Il Palazzo & Capitolato</h2>
         </div>
-        <p class="text-[13px] sm:text-sm text-muted max-w-2xl text-justify leading-relaxed">L'oggetto di intervento è un lotto posizionato nella parte nord del centro storico, davanti alla Basilica di San Gaudenzio: due edifici confinanti allineati su filo strada, uno su Via San Gaudenzio 21, 28100 - Novara e uno su Via Pier Lombardo, con due cortili interni privati.</p>
+        <p class="text-[13px] sm:text-sm text-muted max-w-2xl text-justify leading-relaxed">Un lotto nella parte nord del centro storico, davanti alla Basilica di San Gaudenzio, con due edifici confinanti: quello principale su Via San Gaudenzio 21 e quello su Via Pier Lombardo, a cui si accede dall'androne di Via San Gaudenzio. Attorno, due cortili interni privati.</p>
       </div>
 
       <!-- POSIZIONE (SCREENSHOT 1) -->
@@ -251,8 +240,8 @@
             <div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold mb-1">Posizione · Inquadramento Urbano</div>
             <h3 class="text-lg sm:text-xl font-bold text-ink mb-2.5">Proprietà Immobiliare di Prestigio con Ampi Spazi e Potenziale di Sviluppo</h3>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-xs sm:text-[13px] text-muted leading-snug text-justify">
-              <p>Proprietà immobiliare di prestigio situata in Via San Gaudenzio 21, 28100 - Novara, composta da due edifici confinanti disposti ad angolo con corte interna per parcheggi e aree di manovra, pronta per nuove destinazioni d'uso.</p>
-              <p>I piani fuori terra sono principalmente destinati a uffici, mentre al primo piano seminterrato si trova un'area archivio e al secondo piano seminterrato un corridoio pedonale ipogeo collega i fabbricati dello stesso complesso.</p>
+              <p>Proprietà di prestigio in Via San Gaudenzio 21 a Novara, formata da due edifici confinanti disposti ad angolo attorno ai cortili interni: l'edificio principale su Via San Gaudenzio e quello su Via Pier Lombardo.</p>
+              <p>Il progetto riconverte gli spazi in residenze: gli appartamenti occupano il piano terreno, il primo e il secondo piano, ognuno ha la sua cantina al primo piano seminterrato e al secondo piano seminterrato un passaggio ipogeo collega i fabbricati del complesso.</p>
             </div>
           </div>
           <div id="position-right-bottom" class="bento-card p-2.5 bg-white">
@@ -276,9 +265,9 @@
           <div id="complex-mid-box" class="flex-1 min-w-0 flex flex-col justify-between gap-4">
             <div id="complex-mid-text">
               <div class="font-mono-tech text-[11px] uppercase text-brand font-semibold mb-1">L'immobile · Descrizione Complesso</div>
-              <h3 class="text-xl font-bold text-ink mb-3">Complesso Immobiliare con Cortile Interno e Uffici nel Centro Storico di Novara</h3>
-              <p class="text-xs sm:text-sm text-muted leading-relaxed text-justify mb-3">L'oggetto di intervento è un lotto posizionato nella parte nord del centro storico, subito oltre la Basilica di San Gaudenzio: due edifici confinanti, su Via San Gaudenzio 21, 28100 - Novara e su Via Pier Lombardo, con cortili interni, con ingresso pedonale e carraio in un contesto misto residenziale, terziario e commerciale.</p>
-              <p class="text-xs sm:text-sm text-muted leading-relaxed text-justify">Inoltre, la proprietà include locali inutilizzati, precedentemente adibiti a uffici della Banca Popolare di Novara, situati ai piani terreno e primo di un fabbricato con quattro livelli fuori terra collegati internamente all'immobile di Via San Gaudenzio 21, 28100 - Novara (accessi 19/21).</p>
+              <h3 class="text-xl font-bold text-ink mb-3">Complesso Residenziale con Cortili Interni nel Centro Storico di Novara</h3>
+              <p class="text-xs sm:text-sm text-muted leading-relaxed text-justify mb-3">Il lotto si trova nella parte nord del centro storico, subito oltre la Basilica di San Gaudenzio, in un contesto misto residenziale, terziario e commerciale. I due edifici confinanti, su Via San Gaudenzio 21 e su Via Pier Lombardo, si affacciano su cortili interni privati, con ingresso pedonale e carraio da Via San Gaudenzio.</p>
+              <p class="text-xs sm:text-sm text-muted leading-relaxed text-justify">L'edificio su Via Pier Lombardo, di cui fanno parte il piano seminterrato, il piano terreno e il primo piano, è collegato internamente all'edificio principale e vi si accede dall'androne di Via San Gaudenzio 21 (accessi 19/21). Il progetto lo comprende nella stessa riconversione residenziale.</p>
             </div>
             <div id="complex-mid-photos" class="justified-row flex flex-col sm:flex-row gap-3 items-start mt-auto">
               <div class="justified-item bg-pearl ring-1 ring-line overflow-hidden"><img src="108_COMPLESSO IMMOBILIARE1.jpg" alt="Complesso Immobiliare Angolare" draggable="false" oncontextmenu="return false;" class="w-full h-auto block photo-protected" /></div>
@@ -291,47 +280,49 @@
         </div>
       </div>
 
-      <!-- RACCONTO PER PIANI -->
-      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-5 border-t border-l border-line">
-        <div class="bg-white border-r border-b border-line p-5 flex flex-col justify-between">
-          <div>
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-3"><span class="font-mono-tech text-[11px] font-semibold px-2 py-0.5 bg-brand-tint text-brand border border-brand/30 whitespace-nowrap">A01 / P00 · TERRA</span><span class="font-mono-tech text-[11px] font-semibold text-brand whitespace-nowrap">H. 3,05–3,93 m</span></div>
-            <h3 class="font-bold text-base text-ink mb-2">Androni, Cortili & Uffici</h3>
-            <p class="text-xs sm:text-sm text-muted leading-relaxed text-justify mb-4">Doppio ingresso pedonale e carraio (civ. 21 e 19), locale custode (<span class="font-mono-tech">h 3,20 m</span>), pensilina, 2 cortili interni (<span class="font-mono-tech">321 mq</span>), atrio (<span class="font-mono-tech">60 mq</span>), uffici (<span class="font-mono-tech">856 mq</span>) e locali tecnici (<span class="font-mono-tech">h 3,93 m</span>).</p>
+      <!-- ARCHITETTURA E APPARTAMENTI (come Via Sacchi) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <div class="lg:col-span-7 bento-card p-6 sm:p-8 bg-white">
+          <div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold mb-1">Il progetto · Gli appartamenti</div>
+          <h3 class="text-xl sm:text-2xl font-bold text-ink mb-4">Architettura storica e nuovi appartamenti funzionali</h3>
+          <div class="space-y-3.5 text-sm text-muted leading-relaxed text-justify">
+            <p>Affacciato sulla Basilica di San Gaudenzio, il palazzo conserva il suo valore architettonico e si rinnova all'interno per rispondere alle esigenze dell'abitare di oggi: <strong class="text-ink">14 appartamenti</strong> su Via San Gaudenzio, distribuiti su tre piani attorno ai cortili interni, ognuno con la sua <strong class="text-ink">cantina</strong>.</p>
+            <p>Il <strong class="text-ink">piano terreno</strong> ospita sei appartamenti (1 – 6), con altezze da <strong class="text-ink">3,05</strong> a <strong class="text-ink">3,93 metri</strong>: dal bilocale di <strong class="text-ink">83 mq</strong> di superficie utile all'appartamento 4, di <strong class="text-ink">179 mq</strong>, con un soggiorno di <strong class="text-ink">130 mq</strong>.</p>
+            <p>Il <strong class="text-ink">primo piano</strong> è il piano nobile, con <strong class="text-ink">soffitti storici a cassettoni lignei</strong> e altezze fino a <strong class="text-ink">3,75 metri</strong>: cinque appartamenti (7 – 11) da <strong class="text-ink">106</strong> a <strong class="text-ink">199 mq</strong> di superficie utile, tre dei quali con balcone.</p>
+            <p>Il <strong class="text-ink">secondo piano</strong> accoglie tre grandi appartamenti (12 – 14) da <strong class="text-ink">119</strong> a <strong class="text-ink">200 mq</strong>, con tre camere nei tagli maggiori.</p>
+            <p>Completa il progetto l'edificio su <strong class="text-ink">Via Pier Lombardo</strong>, a cui si accede dall'androne di Via San Gaudenzio: i suoi appartamenti sono in definizione.</p>
           </div>
-          <div class="pt-3 border-t border-line space-y-1 font-mono-tech text-[11px] text-ink"><div class="flex justify-between"><span class="text-muted">Totale A01+P00:</span><span class="whitespace-nowrap">1.614 mq</span></div><div class="flex justify-between"><span class="text-muted">Auto + Manovra:</span><span class="whitespace-nowrap">42 mq</span></div></div>
         </div>
-        <div class="bg-white border-r border-b border-line p-5 flex flex-col justify-between">
-          <div>
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-3"><span class="font-mono-tech text-[11px] font-semibold px-2 py-0.5 bg-pearl text-ink border border-line whitespace-nowrap">P01 · PIANO 1°</span><span class="font-mono-tech text-[11px] font-semibold text-brand whitespace-nowrap">H. 2,70–3,75 m</span></div>
-            <h3 class="font-bold text-base text-ink mb-2">Piano Nobile & Cassettoni</h3>
-            <p class="text-xs sm:text-sm text-muted leading-relaxed text-justify mb-4">Superficie complessiva di <span class="font-mono-tech">1.384 mq</span> tra il corpo principale su Via San Gaudenzio (<span class="font-mono-tech">h 3,75 m</span>) e l'ala su Via Pier Lombardo (<span class="font-mono-tech">h 3,30 / 2,70 m</span>). Conserva soffitti storici a cassettoni lignei e balconate (<span class="font-mono-tech">28 mq</span>).</p>
+        <div class="lg:col-span-5 p-6 sm:p-8 bg-brand text-white flex flex-col">
+          <h3 class="text-xl sm:text-2xl font-bold mb-4 pb-4 border-b border-white/20">Articolazione dei piani</h3>
+          <div class="space-y-2.5">
+            <div class="border border-white/15 bg-white/5 px-4 py-3.5 items-center gap-3" style="display:grid;grid-template-columns:96px 1fr auto">
+              <span class="font-mono-tech text-[11px] font-bold uppercase" style="color:#B7E4C7">Piano 2°</span>
+              <div><div class="text-sm font-bold text-white leading-snug">Tre grandi appartamenti</div><div class="text-xs text-white/70 leading-snug mt-0.5">Appartamenti 12 – 14 · da 119 a 200 mq di S.U.</div></div>
+              <span class="font-mono-tech text-[11px] font-semibold text-right" style="color:#B7E4C7">h 2,87 – 3,70 m</span>
+            </div>
+            <div class="border border-white/15 bg-white/5 px-4 py-3.5 items-center gap-3" style="display:grid;grid-template-columns:96px 1fr auto">
+              <span class="font-mono-tech text-[11px] font-bold uppercase" style="color:#B7E4C7">Piano 1°</span>
+              <div><div class="text-sm font-bold text-white leading-snug">Piano nobile a cassettoni</div><div class="text-xs text-white/70 leading-snug mt-0.5">Appartamenti 7 – 11 · da 106 a 199 mq di S.U.</div></div>
+              <span class="font-mono-tech text-[11px] font-semibold text-right" style="color:#B7E4C7">h fino a 3,75 m</span>
+            </div>
+            <div class="border border-white/15 bg-white/5 px-4 py-3.5 items-center gap-3" style="display:grid;grid-template-columns:96px 1fr auto">
+              <span class="font-mono-tech text-[11px] font-bold uppercase" style="color:#B7E4C7">Piano terreno</span>
+              <div><div class="text-sm font-bold text-white leading-snug">Sei appartamenti sui cortili</div><div class="text-xs text-white/70 leading-snug mt-0.5">Appartamenti 1 – 6 · da 83 a 179 mq di S.U.</div></div>
+              <span class="font-mono-tech text-[11px] font-semibold text-right" style="color:#B7E4C7">h 3,05 – 3,93 m</span>
+            </div>
+            <div class="border border-white/15 bg-white/5 px-4 py-3.5 items-center gap-3" style="display:grid;grid-template-columns:96px 1fr auto">
+              <span class="font-mono-tech text-[11px] font-bold uppercase" style="color:#B7E4C7">Interrati</span>
+              <div><div class="text-sm font-bold text-white leading-snug">Cantine e passaggio ipogeo</div><div class="text-xs text-white/70 leading-snug mt-0.5">Al primo seminterrato le cantine degli appartamenti 1 – 14</div></div>
+              <span class="font-mono-tech text-[11px] font-semibold text-right" style="color:#B7E4C7"></span>
+            </div>
+            <div class="border border-white/15 bg-white/5 px-4 py-3.5 items-center gap-3" style="display:grid;grid-template-columns:96px 1fr auto">
+              <span class="font-mono-tech text-[11px] font-bold uppercase" style="color:#B7E4C7">Pier Lombardo</span>
+              <div><div class="text-sm font-bold text-white leading-snug">Edificio su Via Pier Lombardo</div><div class="text-xs text-white/70 leading-snug mt-0.5">Seminterrato, piano terreno e primo piano · appartamenti in definizione</div></div>
+              <span class="font-mono-tech text-[11px] font-semibold text-right" style="color:#B7E4C7"></span>
+            </div>
           </div>
-          <div class="pt-3 border-t border-line space-y-1 font-mono-tech text-[11px] text-ink"><div class="flex justify-between"><span class="text-muted">Uffici P01:</span><span class="whitespace-nowrap">1.239 mq</span></div><div class="flex justify-between"><span class="text-muted">Scale:</span><span class="whitespace-nowrap">117 mq</span></div></div>
-        </div>
-        <div class="bg-white border-r border-b border-line p-5 flex flex-col justify-between">
-          <div>
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-3"><span class="font-mono-tech text-[11px] font-semibold px-2 py-0.5 bg-pearl text-ink border border-line whitespace-nowrap">P02 · PIANO 2°</span><span class="font-mono-tech text-[11px] font-semibold text-brand whitespace-nowrap">H. 2,70–3,70 m</span></div>
-            <h3 class="font-bold text-base text-ink mb-2">Secondo Piano & Sottotetto</h3>
-            <p class="text-xs sm:text-sm text-muted leading-relaxed text-justify mb-4">Uffici su Via San Gaudenzio (<span class="font-mono-tech">h 3,70 / 2,87 m</span>) e su Via Pier Lombardo (<span class="font-mono-tech">h 2,77 / 2,70 m</span>) per <span class="font-mono-tech">666,22 mq</span>, oltre all'ala sottotetto (<span class="font-mono-tech">320,93 mq</span>) e balconi (<span class="font-mono-tech">2,12 mq</span>).</p>
-          </div>
-          <div class="pt-3 border-t border-line space-y-1 font-mono-tech text-[11px] text-ink"><div class="flex justify-between"><span class="text-muted">Totale P02:</span><span class="whitespace-nowrap">1.066 mq</span></div><div class="flex justify-between"><span class="text-muted">Sottotetto:</span><span class="whitespace-nowrap">321 mq</span></div></div>
-        </div>
-        <div class="bg-white border-r border-b border-line p-5 flex flex-col justify-between">
-          <div>
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-3"><span class="font-mono-tech text-[11px] font-semibold px-2 py-0.5 bg-pearl text-ink border border-line whitespace-nowrap">P03 · PIANO 3°</span><span class="font-mono-tech text-[11px] font-semibold text-brand whitespace-nowrap">167 mq</span></div>
-            <h3 class="font-bold text-base text-ink mb-2">Torretta & Livello Sommitale</h3>
-            <p class="text-xs sm:text-sm text-muted leading-relaxed text-justify mb-4">Piano sommitale angolare servito da vano scale e locale ascensore (<span class="font-mono-tech">16 mq</span> scale + <span class="font-mono-tech">151 mq</span> locale tecnico) affacciato sulla Cupola Antonelliana di San Gaudenzio.</p>
-          </div>
-          <div class="pt-3 border-t border-line space-y-1 font-mono-tech text-[11px] text-ink"><div class="flex justify-between"><span class="text-muted">Sup. Netta:</span><span class="whitespace-nowrap">151 mq</span></div><div class="flex justify-between"><span class="text-muted">Vista:</span><span class="whitespace-nowrap">Cupola 121 m</span></div></div>
-        </div>
-        <div class="bg-white border-r border-b border-line p-5 flex flex-col justify-between md:col-span-2 xl:col-span-1">
-          <div>
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-3"><span class="font-mono-tech text-[11px] font-semibold px-2 py-0.5 bg-ink text-white whitespace-nowrap">S01 / S02 · INT.</span><span class="font-mono-tech text-[11px] font-semibold text-brand whitespace-nowrap">H. 2,15–3,60 m</span></div>
-            <h3 class="font-bold text-base text-ink mb-2">Archivi, Box & Tunnel Ipogeo</h3>
-            <p class="text-xs sm:text-sm text-muted leading-relaxed text-justify mb-4">Piano <span class="font-mono-tech">S01</span> (<span class="font-mono-tech">399 mq</span>): archivi (<span class="font-mono-tech">h 3,60 m</span>), centrale termica, box (<span class="font-mono-tech">h 2,47 m</span>), cantine (<span class="font-mono-tech">h 2,15–2,50 m</span>). Piano <span class="font-mono-tech">S02</span> (<span class="font-mono-tech">75 mq</span>): tunnel pedonale ipogeo.</p>
-          </div>
-          <div class="pt-3 border-t border-line space-y-1 font-mono-tech text-[11px] text-ink"><div class="flex justify-between"><span class="text-muted">Totale S1 + S2:</span><span class="whitespace-nowrap">474 mq</span></div><div class="flex justify-between"><span class="text-muted">Collegamento:</span><span class="whitespace-nowrap">Tunnel Ipogeo</span></div></div>
+          <p class="text-[11px] text-white/60 mt-4">S.U. = superficie utile. Altezze dal rilievo dello stato di fatto.</p>
         </div>
       </div>
 
@@ -351,7 +342,7 @@
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 pt-6 border-t border-line items-start">
           <div class="border-l-2 border-brand pl-4">
             <h4 class="font-bold text-sm text-ink mb-2">Edificio di Pregio con Valenza Storica e Architettonica</h4>
-            <p class="text-xs text-muted leading-relaxed text-justify">Questo immobile si distingue per il suo alto valore storico e architettonico, con facciate a cortina ottocentesche, portali ad arco e sale di rappresentanza caratterizzate da soffitti a cassettoni lignei e altezze interne fino a 3,75–3,93 m. La struttura muraria, solida e ben conservata, conferisce prestigio e identità unica a ogni futura unità residenziale o direzionale.</p>
+            <p class="text-xs text-muted leading-relaxed text-justify">Questo immobile si distingue per il suo alto valore storico e architettonico, con facciate a cortina ottocentesche, portali ad arco e sale di rappresentanza caratterizzate da soffitti a cassettoni lignei e altezze interne fino a 3,75–3,93 m. La struttura muraria, solida e ben conservata, conferisce prestigio e identità unica a ogni futuro appartamento.</p>
           </div>
           <div class="border-l-2 border-brand pl-4">
             <h4 class="font-bold text-sm text-ink mb-2">Posizione Strategica di Fronte alla Basilica di San Gaudenzio</h4>
@@ -359,7 +350,7 @@
           </div>
           <div class="border-l-2 border-brand pl-4">
             <h4 class="font-bold text-sm text-ink mb-2">Edificio Articolato con Cortili Interni di Pertinenza</h4>
-            <p class="text-xs text-muted leading-relaxed text-justify">L'articolazione sui due edifici confinanti racchiude due cortili interni privati pavimentati in ciottolato (321 mq complessivi) oltre a balconate interne e terrazze. Questi spazi riservati e silenziosi risultano ideali per posti auto protetti, patii privati al piano terra, giardini d'inverno e percorsi protetti lontani dal traffico urbano.</p>
+            <p class="text-xs text-muted leading-relaxed text-justify">I due edifici confinanti racchiudono due cortili interni privati pavimentati in ciottolato (321 mq complessivi) oltre a balconate interne e terrazze. Questi spazi riservati e silenziosi risultano ideali per posti auto protetti, patii privati al piano terra, giardini d'inverno e percorsi protetti lontani dal traffico urbano.</p>
           </div>
           <div class="border-l-2 border-brand pl-4">
             <h4 class="font-bold text-sm text-ink mb-2">Doppio Ingresso da Pubblica Via per Maggiore Accessibilità</h4>
@@ -371,31 +362,25 @@
         </div>
       </div>
 
-      <!-- 3 CARDS CAPITOLATO -->
+      <!-- 3 CARDS: LUCE, CAPITOLATO, CHIAVI IN MANO (come Via Sacchi) -->
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        <div class="bento-card p-6 sm:p-8 flex flex-col justify-between">
-          <div>
-            <div class="w-10 h-10 border border-line bg-pearl flex items-center justify-center text-brand mb-5"><i data-lucide="sun" class="w-5 h-5"></i></div>
-            <div class="font-mono-tech text-[11px] uppercase tracking-wider text-muted mb-1">01 · Comfort & Luce</div>
-            <h3 class="text-lg font-bold text-ink mb-3">Esposizione e Luce Naturale</h3>
-            <p class="text-sm text-muted leading-relaxed text-justify">Sviluppo angolare su due pubbliche vie (Via San Gaudenzio 21, 28100 - Novara e Via Pier Lombardo) e doppio affaccio sui due cortili interni privati, con ampie finestrature e altezze interne fino a <span class="font-mono-tech">3,75–3,93 m</span> per garantire massima luminosità naturale, ventilazione trasversale e comfort acustico in ogni ambiente.</p>
-          </div>
+        <div class="bento-card p-6 sm:p-8 bg-white">
+          <div class="w-10 h-10 border border-line bg-pearl flex items-center justify-center text-brand mb-5"><i data-lucide="sun" class="w-5 h-5"></i></div>
+          <div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold mb-1">Luce & doppio affaccio</div>
+          <h3 class="text-lg font-bold text-ink mb-3">Esposizione e luce naturale</h3>
+          <div class="space-y-3 text-sm text-muted leading-relaxed text-justify"><p>Lo sviluppo ad angolo e l'affaccio sui cortili interni accompagnano la luce naturale negli appartamenti:</p><ul class="list-disc pl-5 space-y-1.5 text-left" style="list-style:disc;padding-left:1.25rem"><li><strong class="text-ink">Fronte strada</strong> su Via San Gaudenzio, davanti alla Basilica</li><li><strong class="text-ink">Cortili interni</strong> privati, più riservati e silenziosi</li><li><strong class="text-ink">Ventilazione trasversale</strong> naturale negli appartamenti con doppio affaccio</li><li><strong class="text-ink">Soffitti alti</strong>, fino a 3,75 m al piano nobile, che amplificano la luce</li></ul><p>Ambienti luminosi e ariosi, piacevoli da vivere in ogni stagione.</p></div>
         </div>
-        <div class="bento-card p-6 sm:p-8 flex flex-col justify-between">
-          <div>
-            <div class="w-10 h-10 border border-line bg-pearl flex items-center justify-center text-brand mb-5"><i data-lucide="sliders" class="w-5 h-5"></i></div>
-            <div class="font-mono-tech text-[11px] uppercase tracking-wider text-muted mb-1">02 · Finiture & Varianti</div>
-            <h3 class="text-lg font-bold text-ink mb-3">Capitolato Personalizzabile</h3>
-            <p class="text-sm text-muted leading-relaxed text-justify">Recupero conservativo dei soffitti storici a cassettoni lignei e delle modanature d'epoca, affiancato da un capitolato di pregio personalizzabile: pavimenti in legno naturale e pietra, serramenti ad alto isolamento termo-acustico, impiantistica di ultima generazione e ampia flessibilità nella distribuzione interna.</p>
-          </div>
+        <div class="bento-card p-6 sm:p-8 bg-white">
+          <div class="w-10 h-10 border border-line bg-pearl flex items-center justify-center text-brand mb-5"><i data-lucide="sliders" class="w-5 h-5"></i></div>
+          <div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold mb-1">Finiture contemporanee</div>
+          <h3 class="text-lg font-bold text-ink mb-3">Capitolato personalizzabile</h3>
+          <div class="space-y-3 text-sm text-muted leading-relaxed text-justify"><p>Ogni appartamento si consegna con un <strong class="text-ink">capitolato</strong> che offre già una scelta tra materiali e finiture selezionati, pensati per unire il carattere storico del palazzo a un gusto contemporaneo.</p><p>Chi desidera di più può scegliere nell'<strong class="text-ink">extra-capitolato</strong> materiali e finiture alternativi, con un supporto progettuale dedicato che accompagna l'acquirente nelle scelte e negli abbinamenti, per una casa che rispecchi il proprio stile.</p><p>La personalizzazione si definisce prima della consegna, così da ricevere l'appartamento già finito secondo i propri gusti, senza lavori successivi.</p></div>
         </div>
-        <div class="bento-card p-6 sm:p-8 flex flex-col justify-between">
-          <div>
-            <div class="w-10 h-10 border border-line bg-pearl flex items-center justify-center text-brand mb-5"><i data-lucide="key-round" class="w-5 h-5"></i></div>
-            <div class="font-mono-tech text-[11px] uppercase tracking-wider text-muted mb-1">03 · Consegna Chiavi in Mano</div>
-            <h3 class="text-lg font-bold text-ink mb-3">Consegna Chiavi in Mano con Arredi</h3>
-            <p class="text-sm text-muted leading-relaxed text-justify">Possibilità di consegna completa chiavi in mano comprensiva di arredi su misura, cucine attrezzate, armadiature integrate e progettazione illuminotecnica dedicata, pronta sia per abitazione privata di rappresentanza sia per messa a reddito immediata per executive, professionisti o locazioni qualificate.</p>
-          </div>
+        <div class="bento-card p-6 sm:p-8 bg-white">
+          <div class="w-10 h-10 border border-line bg-pearl flex items-center justify-center text-brand mb-5"><i data-lucide="key-round" class="w-5 h-5"></i></div>
+          <div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold mb-1">Pronto da abitare</div>
+          <h3 class="text-lg font-bold text-ink mb-3">Opzione «Chiavi in mano»</h3>
+          <div class="space-y-3 text-sm text-muted leading-relaxed text-justify"><p>Si offre la possibilità di avere l'appartamento <strong class="text-ink">arredato in ogni ambiente</strong>, scegliendo a catalogo:</p><ul class="list-disc pl-5 space-y-1.5 text-left" style="list-style:disc;padding-left:1.25rem"><li><strong class="text-ink">Cucina</strong> completa di elettrodomestici</li><li><strong class="text-ink">Cabine armadio</strong> attrezzate</li><li><strong class="text-ink">Bagni</strong> completi, con box doccia e zona lavanderia</li><li><strong class="text-ink">Arredi</strong> per il soggiorno, le camere e ogni altro ambiente</li></ul><p>Le planimetrie arredate suggeriscono come si può vivere ogni appartamento. Ogni proposta può essere progettata e personalizzata secondo le esigenze dell'acquirente.</p></div>
         </div>
       </div>
 
@@ -488,7 +473,7 @@
         <div class="bento-card p-6 sm:p-8 bg-pearl/40">
           <div class="flex flex-wrap items-center justify-between gap-3 border-b border-line pb-4 mb-5">
             <div class="flex items-center gap-3"><div class="w-9 h-9 bg-ink text-white flex items-center justify-center"><i data-lucide="trending-up" class="w-4 h-4"></i></div><div><div class="font-mono-tech text-[11px] uppercase text-muted">Profilo Investitore</div><h3 class="text-lg font-bold text-ink">Per chi acquista a reddito / investimento</h3></div></div>
-            <span class="font-mono-tech text-xs px-2.5 py-1 bg-brand-tint border border-brand/30 text-brand font-semibold whitespace-nowrap">Canone Attuale 454.949 €</span>
+            <span class="font-mono-tech text-xs px-2.5 py-1 bg-brand-tint border border-brand/30 text-brand font-semibold whitespace-nowrap">14 appartamenti di progetto</span>
           </div>
           <ul class="space-y-3 text-sm text-muted text-justify">
             <li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Vulcan Project — Silicon Box (3,2 Mld € · 1.600+ posti di lavoro):</strong> Il più grande investimento di una multinazionale asiatica in Italia (sostegno 1,3 Mld € Invitalia, Open EU Foundry su 60 ettari ad Agognate, cantieri 2027) porterà 1.600 addetti diretti e migliaia nell'indotto, creando un'eccezionale necessità di nuove abitazioni e locazioni executive in centro.</span></li>
@@ -496,7 +481,7 @@
             <li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Università e Ricerca:</strong> Università del Piemonte Orientale (3 facoltà, 17 corsi di laurea), sedi di Politecnico di Torino, UniMi ed eCampus a 4–10 minuti a piedi, in costante sinergia formativa con il nuovo polo dei semiconduttori.</span></li>
             <li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Commercio, tessile e moda:</strong> Distretto del commercio e uno dei principali poli di ricerca e sviluppo nel settore tessile e moda in Italia, con elevata attrattività per manager e consulenti.</span></li>
             <li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Turismo ed enogastronomia:</strong> Offerta ricettiva in espansione e forte richiamo culturale ed enogastronomico (vini delle Colline, riso Arborio, teatri e musei del centro).</span></li>
-            <li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Flessibilità progettuale e reddito immediato:</strong> Proposta progettuale di riconversione sui due edifici (Via San Gaudenzio e Via Pier Lombardo), accanto a contratto bancario stabilizzato.</span></li>
+            <li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Tagli per abitare e per investire:</strong> Un unico progetto di riconversione residenziale sui due edifici (Via San Gaudenzio e Via Pier Lombardo), con appartamenti da 83 a 200 mq di superficie utile, adatti sia all'abitazione sia alla locazione.</span></li>
           </ul>
         </div>
       </div>
@@ -660,16 +645,37 @@
   <section id="dati-metrature" class="scroll-mt-16 bg-pearl border-b border-line py-14 lg:py-18">
     <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
       <div>
-        <div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-2">05 / Situazione Locativa, Consistenza Attuale (4.704 mq) &amp; Quadro Sinottico di Progetto</div>
+        <div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-2">05 / Stato di Fatto, Situazione Locativa &amp; Proposta Progettuale</div>
         <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Dati & Metrature</h2>
         <button type="button" onclick="downloadTablesPdf()" class="mt-4 inline-flex items-center gap-2 bg-brand hover:bg-brand-hover text-white text-sm font-semibold px-4 py-2.5 cursor-pointer"><i data-lucide="file-down" class="w-4 h-4"></i><span>Scarica tutte le tabelle (PDF)</span><span class="font-normal text-white/80 text-xs" id="tablesPdfInfo">· 16 pagine · previa accettazione dell'accordo di riservatezza</span></button>
       </div>
 
       <div class="mb-6">
-        <div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-2">Parte A · Situazione Attuale · Situazione Locativa, Superfici e Rilievo</div>
+        <div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-2">Situazione Attuale · Stato di Fatto e Situazione Locativa</div>
         <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Tabelle Riassuntive dello Stato di Fatto</h3>
-        <div class="text-sm text-ink bg-brand-tint border-l-4 border-brand px-4 py-3 mt-4 max-w-3xl leading-relaxed">Oggi l'immobile è <strong>interamente locato a reddito</strong> a un primario istituto bancario, con contratto 12+6 anni in essere dal 2021 e prima scadenza al 31/12/2032. Questa parte descrive l'immobile così com'è: la situazione locativa e le superfici ufficiali fornite dalla proprietà, seguite dalle superfici stimate dal rilievo dello stato di fatto. La proposta di riconversione residenziale è nella Parte B.</div>
+        <div class="text-sm text-ink bg-brand-tint border-l-4 border-brand px-4 py-3 mt-4 max-w-3xl leading-relaxed">Oggi l'immobile è <strong>interamente locato a reddito</strong> a un primario istituto bancario, con contratto 12+6 anni in essere dal 2021 e prima scadenza al 31/12/2032. Questa parte descrive l'immobile così com'è: prima le superfici stimate dal rilievo dello stato di fatto, poi la situazione locativa e le superfici ufficiali fornite dalla proprietà. La proposta di riconversione residenziale è più sotto, nella proposta progettuale.</div>
       </div>
+
+      <div id="dm-stato-di-fatto" class="scroll-mt-20 pt-2"><h4 class="text-xl font-bold text-ink">Stato di fatto — rilievo e superfici stimate per piano</h4></div>
+
+      <div id="rilievo" class="scroll-mt-20 mb-6">
+        <div class="bento-card bg-white overflow-hidden">
+          <div class="p-4 sm:p-5 border-b border-line bg-white">
+            <h3 class="font-bold text-base text-ink">Rilievo dello Stato di Fatto | Superfici per Piano</h3>
+            <p class="text-xs text-muted mt-1 text-justify">Superfici stimate da CROTTI STP sulle planimetrie dello stato di fatto, secondo i criteri di calcolo del sito (S.C.V. e S.U., arrotondate al metro quadro locale per locale). Sono dati tecnici stimati: non sostituiscono la consistenza ufficiale fornita dalla proprietà e riportata più sotto, nella situazione locativa, che ne resta il riferimento.</p>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse tech-table font-mono-tech text-xs">
+              <thead class="bg-pearl text-[11px] uppercase text-muted"><tr><th class="py-3 px-3">Piano</th><th class="py-3 px-3">Uso attuale</th><th class="py-3 px-3 text-right whitespace-nowrap">S.C.V.</th><th class="py-3 px-3 text-right whitespace-nowrap">S.U.</th></tr></thead>
+              <tbody id="survey-body" class="text-ink"></tbody>
+              <tfoot id="survey-foot" class="bg-brand-tint font-semibold text-ink"></tfoot>
+            </table>
+          </div>
+        </div>
+        <div id="survey-floors" class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6"></div>
+      </div>
+
+      <div id="dm-situazione-locativa" class="scroll-mt-20 pt-2"><h4 class="text-xl font-bold text-ink">Situazione locativa — contratto in essere e superfici ufficiali</h4></div>
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         <div class="lg:col-span-7 bento-card bg-white p-6 sm:p-8 flex flex-col justify-between">
@@ -733,27 +739,10 @@
         <div class="px-4 sm:px-5 py-3 border-t border-line space-y-1"><p class="text-xs text-muted text-justify">* Superficie lorda: consistenza complessiva dell'immobile, muri compresi e senza coefficienti, inclusi scale, balconi, locali tecnici, posti auto, area di manovra e spazi esterni. Corrisponde al totale della tabella delle superfici attuali per piano e destinazione.</p><p class="text-xs text-muted text-justify">Valori arrotondati al metro quadro: per effetto degli arrotondamenti alcune somme di riga o di colonna possono differire di 1 mq dal totale indicato.</p></div>
       </div>
 
-      <div id="rilievo" class="scroll-mt-20 mb-6">
-        <div class="bento-card bg-white overflow-hidden">
-          <div class="p-4 sm:p-5 border-b border-line bg-white">
-            <h3 class="font-bold text-base text-ink">Rilievo dello Stato di Fatto | Superfici per Piano</h3>
-            <p class="text-xs text-muted mt-1 text-justify">Superfici stimate da CROTTI STP sulle planimetrie dello stato di fatto, secondo i criteri di calcolo del sito (S.C.V. e S.U., arrotondate al metro quadro locale per locale). Sono dati tecnici stimati: non sostituiscono la consistenza ufficiale fornita dalla proprietà e riportata qui sopra, che resta il riferimento della situazione locativa.</p>
-          </div>
-          <div class="overflow-x-auto">
-            <table class="w-full text-left border-collapse tech-table font-mono-tech text-xs">
-              <thead class="bg-pearl text-[11px] uppercase text-muted"><tr><th class="py-3 px-3">Piano</th><th class="py-3 px-3">Uso attuale</th><th class="py-3 px-3 text-right whitespace-nowrap">S.C.V.</th><th class="py-3 px-3 text-right whitespace-nowrap">S.U.</th></tr></thead>
-              <tbody id="survey-body" class="text-ink"></tbody>
-              <tfoot id="survey-foot" class="bg-brand-tint font-semibold text-ink"></tfoot>
-            </table>
-          </div>
-        </div>
-        <div id="survey-floors" class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6"></div>
-      </div>
-
       <div class="mt-16 pt-10 border-t-4 border-brand"></div>
       <div id="riepilogo" class="scroll-mt-20">
         <div class="mb-6">
-          <div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-2">Parte B · Proposta Progettuale</div>
+          <div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-2">Proposta Progettuale · San Gaudenzio e Pier Lombardo</div>
           <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Tabelle riassuntive dati di progetto</h3>
           <p class="text-sm text-muted mt-2 max-w-3xl">Quadro sinottico della proposta progettuale per edificio e per singolo piano, con confronto diretto tra Superficie Commerciale Vendibile (S.C.V.) e Superficie Utile (S.U.). Prima Via San Gaudenzio, poi Via Pier Lombardo.</p>
           <div class="text-sm text-ink bg-brand-tint border-l-4 border-brand px-4 py-3 mt-4 max-w-3xl leading-relaxed">Un unico progetto di riconversione residenziale per tutta la proprietà, che si sviluppa su due vie. <strong>San Gaudenzio</strong>: 14 appartamenti (1 – 14) ai piani terreno, primo e secondo, ciascuno con la sua cantina al primo piano interrato; il secondo piano interrato e il piano terzo ospitano solo parti comuni e locali tecnici. <strong>Pier Lombardo</strong>: appartamenti in definizione; le superfici riportate sono un'ipotesi provvisoria, in attesa delle tavole definitive.</div>
@@ -882,7 +871,7 @@
           <div class="sm:whitespace-nowrap">Progetto: CROTTI STP — <a href="https://maps.google.com/maps?t=k&q=Corso+Duca+degli+Abruzzi+27,+10129+Torino&z=18" target="_blank" rel="noopener noreferrer" class="hover:text-white underline whitespace-nowrap">Corso Duca degli Abruzzi 27, 10129 - Torino ↗︎</a></div>
         </div>
       </div>
-      <div class="font-mono-tech text-[11px] text-slate-400 lg:whitespace-nowrap">Superficie lorda 4.704 mq · Via San Gaudenzio 21, 28100 - Novara</div>
+      <div class="font-mono-tech text-[11px] text-slate-400 lg:whitespace-nowrap">14 appartamenti di progetto · Via San Gaudenzio 21, 28100 - Novara</div>
     </div>
   </footer>
 <!-- MODALE LIGHTBOX: planimetrie a schermo intero -->
@@ -995,7 +984,7 @@
       <h3 class="text-xl font-bold text-ink mb-2">Richiedi Dossier Completo & Info</h3>
       <p class="text-sm text-muted mb-6">Operazione di ristrutturazione e vendita a cura di <strong>DHOMET Immobiliare</strong> (info@dhomet.com · +39 011 0262860); progettazione a cura di <strong>CROTTI STP</strong> (bragacrotti@gmail.com · +39 349 3416640).</p>
       <button type="button" onclick="downloadDossierPdf()" class="w-full mb-6 inline-flex items-center justify-between gap-3 bg-brand hover:bg-brand-hover text-white px-4 py-3 transition-colors cursor-pointer text-left">
-        <span class="flex items-center gap-3"><i data-lucide="file-down" class="w-5 h-5 shrink-0"></i><span><span class="block text-sm font-semibold">Scarica il dossier (PDF)</span><span class="block text-[11px] text-white/80">Versione provvisoria · 70 pagine · previa accettazione dell'accordo di riservatezza</span></span></span>
+        <span class="flex items-center gap-3"><i data-lucide="file-down" class="w-5 h-5 shrink-0"></i><span><span class="block text-sm font-semibold">Scarica il dossier (PDF)</span><span class="block text-[11px] text-white/80">Versione provvisoria · 68 pagine · previa accettazione dell'accordo di riservatezza</span></span></span>
         <i data-lucide="arrow-down-to-line" class="w-4 h-4 shrink-0"></i>
       </button>
       <div class="font-mono-tech text-[11px] uppercase tracking-wider text-muted mb-3">Oppure richiedi informazioni</div>
@@ -2244,14 +2233,14 @@ function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFrac
     // Sottomenu del menu in alto (come l'indice dei PDF). Su tablet e smartphone il primo tocco apre le sottovoci, il secondo apre il capitolo.
     (function () {
       var SUB = {
-        '#palazzo': [['Il Complesso', 'Complesso Immobiliare con Cortile'], ['I Punti di Forza', 'I punti di forza'], ['Galleria Fotografica', 'Galleria Fotografica']],
+        '#palazzo': [['Il Complesso', 'Complesso Residenziale con Cortili'], ['Gli Appartamenti', 'Architettura storica e nuovi appartamenti'], ['Capitolato e Chiavi in Mano', 'Capitolato personalizzabile'], ['I Punti di Forza', 'I punti di forza'], ['Galleria Fotografica', 'Galleria Fotografica']],
         '#zona': [['Collegamenti con Milano', 'Centro di Milano'], ['Polo Europeo dei Microchip', 'Primo polo europeo'], ['Per Chi Acquista', 'Per chi acquista per abitare'], ['Storia e Cultura', 'Tra storia, cultura'], ['Una Città in Crescita', 'Una città in crescita']],
         '#stato-attuale': [['Tutte le Planimetrie', '#stato-attuale']].concat(EXISTING_FLOORS.map(function (f) { return [BUILDINGS[f.building].label + ' | ' + pianoShort(f.title), '#sa-' + f.num]; })),
         '#progetto': [['Tutte le Tavole', '#progetto']].concat(PROJECT_FLOORS.map(function (f) { return [BUILDINGS[f.building].label + ' | ' + pianoShort(f.label), '#pp-' + f.id]; })),
         '#dati-metrature': [
-          ['Situazione locativa', null], ['Contratto e canone', 'Situazione locativa'], ['Superfici ufficiali per piano e destinazione', 'Le Superfici Attuali'],
-          ['Stato di fatto', null], ['Riepilogo del rilievo per piano', 'Rilievo dello Stato di Fatto'], ['Dettaglio dei locali · San Gaudenzio', 'Stato di fatto | Via San Gaudenzio'], ['Dettaglio dei locali · Pier Lombardo', 'Stato di fatto | Via Pier Lombardo'],
-          ['Proposta progettuale', null], ["Dati riassuntivi dell'intero stabile", "Dati riassuntivi dell'intero stabile"], ['Composizione S.C.V. e S.U.', 'Composizione della Superficie Commerciale'], ['Dettaglio · San Gaudenzio · Piano terreno', 'Proposta progettuale | Via San Gaudenzio | Piano terreno'], ['Dettaglio · San Gaudenzio · Piano 1°', 'Proposta progettuale | Via San Gaudenzio | Piano 1°'], ['Dettaglio · San Gaudenzio · Piano 2°', 'Proposta progettuale | Via San Gaudenzio | Piano 2°'], ['Dettaglio · Pier Lombardo', 'Proposta progettuale | Via Pier Lombardo'], ['Specchietto coefficienti S.C.V.', 'js:scv'], ['Specchietto S.U.', 'js:slp']
+          ['Stato di fatto', '#dm-stato-di-fatto', 'H'], ['Riepilogo del rilievo per piano', 'Rilievo dello Stato di Fatto'], ['Dettaglio dei locali · San Gaudenzio', 'Stato di fatto | Via San Gaudenzio'], ['Dettaglio dei locali · Pier Lombardo', 'Stato di fatto | Via Pier Lombardo'],
+          ['Situazione locativa', '#dm-situazione-locativa', 'H'], ['Contratto e canone', 'Situazione locativa'], ['Superfici ufficiali per piano e destinazione', 'Le Superfici Attuali'],
+          ['Proposta progettuale', '#riepilogo', 'H'], ["Dati riassuntivi dell'intero stabile", "Dati riassuntivi dell'intero stabile"], ['Composizione S.C.V. e S.U.', 'Composizione della Superficie Commerciale'], ['Dettaglio · San Gaudenzio · Piano terreno', 'Proposta progettuale | Via San Gaudenzio | Piano terreno'], ['Dettaglio · San Gaudenzio · Piano 1°', 'Proposta progettuale | Via San Gaudenzio | Piano 1°'], ['Dettaglio · San Gaudenzio · Piano 2°', 'Proposta progettuale | Via San Gaudenzio | Piano 2°'], ['Dettaglio · Pier Lombardo', 'Proposta progettuale | Via Pier Lombardo'], ['Specchietto coefficienti S.C.V.', 'js:scv'], ['Specchietto S.U.', 'js:slp']
         ]
       };
       /* una tavola nascosta dai filtri della proposta: si tolgono i filtri prima di andarci */
@@ -2273,7 +2262,7 @@ function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFrac
       function build() {
         Object.keys(SUB).forEach(function (href) {
           var sec = document.querySelector(href); if (!sec) return;
-          var items = SUB[href].map(function (it, n) { if (it[1] === null || it[1].charAt(0) === '#' || it[1].indexOf('js:') === 0) return it; var t = findTarget(sec, it[1], n + 1); return t ? [it[0], t] : null; }).filter(Boolean);
+          var items = SUB[href].map(function (it, n) { if (it[2] === 'H' || it[1].charAt(0) === '#' || it[1].indexOf('js:') === 0) return it; var t = findTarget(sec, it[1], n + 1); return t ? [it[0], t] : null; }).filter(Boolean);
           if (!items.length) return;
           // menu desktop
           var a = document.querySelector('header nav a[href="' + href + '"]');
@@ -2283,8 +2272,8 @@ function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFrac
             a.insertAdjacentHTML('beforeend', '<span class="navdd-caret">▾</span>');
             var menu = document.createElement('div'); menu.className = 'navdd-menu';
             items.forEach(function (it) {
-              if (it[1] === null) { var h = document.createElement('div'); h.className = 'navdd-sep'; h.textContent = it[0]; menu.appendChild(h); return; }
-              var l = document.createElement('a'); l.href = it[1].indexOf('js:') === 0 ? '#' : it[1]; l.textContent = it[0]; if (items.some(function (x) { return x[1] === null; })) l.className = 'navdd-in';
+              if (it[2] === 'H') { var h = document.createElement('a'); h.href = it[1]; h.className = 'navdd-sep'; h.textContent = it[0]; h.addEventListener('click', function () { wrap.classList.remove('open'); }); menu.appendChild(h); return; }
+              var l = document.createElement('a'); l.href = it[1].indexOf('js:') === 0 ? '#' : it[1]; l.textContent = it[0]; if (items.some(function (x) { return x[2] === 'H'; })) l.className = 'navdd-in';
               l.addEventListener('click', function (ev) { wrap.classList.remove('open'); if (it[1].indexOf('js:') === 0) { ev.preventDefault(); openInfoModal(it[1].slice(3)); } else if (/^#(pp|sa)-/.test(it[1])) { ev.preventDefault(); reach(it[1]); } }); menu.appendChild(l); });
             wrap.appendChild(menu);
             a.addEventListener('click', function (e) {
@@ -2300,7 +2289,7 @@ function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFrac
           if (m) {
             var box = document.createElement('div'); box.className = 'mob-sub hidden';
             items.forEach(function (it) {
-              if (it[1] === null) { var h = document.createElement('div'); h.className = 'px-3 pt-2 pb-0.5 font-mono-tech text-[10px] uppercase tracking-wider text-brand font-semibold'; h.textContent = it[0]; box.appendChild(h); return; }
+              if (it[2] === 'H') { var h = document.createElement('a'); h.href = it[1]; h.className = 'block px-3 pt-2 pb-0.5 font-mono-tech text-[10px] uppercase tracking-wider text-brand font-semibold'; h.textContent = it[0]; h.addEventListener('click', function () { toggleMobileMenu(); }); box.appendChild(h); return; }
               var l = document.createElement('a'); l.href = it[1].indexOf('js:') === 0 ? '#' : it[1]; l.textContent = it[0]; l.className = 'block px-3 py-1.5 text-sm text-muted hover:bg-pearl';
               l.addEventListener('click', function (ev) { toggleMobileMenu(); if (it[1].indexOf('js:') === 0) { ev.preventDefault(); openInfoModal(it[1].slice(3)); } else if (/^#(pp|sa)-/.test(it[1])) { ev.preventDefault(); setTimeout(function () { reach(it[1]); }, 30); } }); box.appendChild(l); });
             m.insertAdjacentElement('afterend', box);
