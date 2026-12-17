@@ -72,6 +72,10 @@
     .navdd-menu a:hover { background: #F4F6F8; color: #1B4332; }
     @media (hover: hover) { .navdd:hover .navdd-menu, .navdd:focus-within .navdd-menu { display: block; } }
     .navdd.open .navdd-menu { display: block; }
+    .navdd-sep { padding: 9px 14px 3px; font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #1B4332; border-top: 1px solid #EEF2F6; }
+    .navdd-sep:first-child { border-top: 0; }
+    .navdd-menu a.navdd-in { padding-left: 22px; }
+    .navdd-menu { max-height: 80vh; overflow-y: auto; }
     .navdd-caret { display: inline-block; margin-left: 4px; font-size: 9px; opacity: .6; }
     .mob-sub { padding-left: 14px; border-left: 2px solid #F1F6F3; margin-left: 12px; }
     [id^="sub-"], [id^="sa-"], [id^="pp-"] { scroll-margin-top: 84px; }
@@ -624,16 +628,18 @@
         <div>
           <div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-2">04 / Proposta Progettuale di Riconversione (Tavole per Piano)</div>
           <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">La Proposta Progettuale — Piante Arredate &amp; Tavole Tecniche</h2>
-          <p class="text-sm text-muted mt-2 max-w-3xl">Proposta progettuale sviluppata sui due edifici confinanti. Per ogni piano: prima la pianta arredata, poi la tavola tecnica. Via San Gaudenzio (6 livelli) seguita da Via Pier Lombardo (3 livelli).</p>
+          <p class="text-sm text-muted mt-2 max-w-3xl">Un unico progetto per tutta la proprietà, sulle due vie: prima i piani su San Gaudenzio (6 livelli), poi quelli su Pier Lombardo (3 livelli). Per ogni piano la pianta arredata e la tavola tecnica, affiancate.</p>
         </div>
       </div>
-      <div class="bento-card bg-pearl p-4 sm:p-5 mb-8 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-        <div class="flex flex-wrap items-center gap-2"><span class="font-mono-tech text-xs uppercase text-muted mr-1">Edificio:</span><div id="building-filters" class="flex flex-wrap gap-1.5"></div></div>
-        <div class="flex flex-wrap items-center justify-between lg:justify-end gap-4">
-          <div class="flex flex-wrap items-center gap-2"><span class="font-mono-tech text-xs uppercase text-muted">Vista:</span><div id="view-filters" class="inline-flex flex-wrap border border-line bg-white p-0.5"></div></div>
-          <div id="project-count" class="font-mono-tech text-xs font-semibold text-brand px-3 py-1.5 bg-white border border-line whitespace-nowrap">-- piani</div>
-        </div>
+      <div class="bento-card bg-brand text-white p-5 sm:p-6 mb-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div><div class="font-mono-tech text-[11px] uppercase tracking-widest text-white/70 font-semibold mb-1">Un unico progetto · San Gaudenzio e Pier Lombardo</div><h3 class="text-xl sm:text-2xl font-bold">Proposta progettuale</h3><p class="text-sm text-white/85 mt-1 max-w-3xl">Riconversione residenziale dell'intera proprietà: 14 appartamenti su San Gaudenzio, Pier Lombardo in definizione. Per ogni piano la pianta arredata e la tavola tecnica, dal piano più basso.</p></div>
+        <span id="project-total" class="font-mono-tech text-xs font-semibold px-3 py-1.5 bg-white text-brand whitespace-nowrap self-start md:self-center">-- planimetrie</span>
       </div>
+      <div class="bento-card bg-pearl p-3 sm:p-4 mb-3 flex flex-col xl:flex-row xl:items-center justify-between gap-3">
+        <div id="floor-filters" class="flex flex-wrap gap-1.5"></div>
+        <div id="view-filters" class="inline-flex flex-wrap border border-line bg-white p-0.5 self-start xl:self-center"></div>
+      </div>
+      <div class="flex flex-wrap justify-between gap-2 text-xs text-muted mb-6"><span id="project-count">--</span><span>Clicca su una planimetria per aprirla a schermo intero</span></div>
       <div id="project-grid" class="space-y-10"></div>
     </div>
   </section>
@@ -750,7 +756,7 @@
           <div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-2">Parte B · Proposta Progettuale</div>
           <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Tabelle riassuntive dati di progetto</h3>
           <p class="text-sm text-muted mt-2 max-w-3xl">Quadro sinottico della proposta progettuale per edificio e per singolo piano, con confronto diretto tra Superficie Commerciale Vendibile (S.C.V.) e Superficie Utile (S.U.). Prima Via San Gaudenzio, poi Via Pier Lombardo.</p>
-          <div class="text-sm text-ink bg-brand-tint border-l-4 border-brand px-4 py-3 mt-4 max-w-3xl leading-relaxed">La proposta progettuale riconverte a residenza l'edificio su Via San Gaudenzio: <strong>14 appartamenti</strong> (1/A – 14/A) ai piani terreno, primo e secondo, ciascuno con la sua cantina al primo piano interrato. Il secondo piano interrato e il piano terzo ospitano solo parti comuni e locali tecnici. Per Via Pier Lombardo le superfici di progetto sono un'ipotesi provvisoria, in attesa delle tavole definitive.</div>
+          <div class="text-sm text-ink bg-brand-tint border-l-4 border-brand px-4 py-3 mt-4 max-w-3xl leading-relaxed">Un unico progetto di riconversione residenziale per tutta la proprietà, che si sviluppa su due vie. <strong>San Gaudenzio</strong>: 14 appartamenti (1 – 14) ai piani terreno, primo e secondo, ciascuno con la sua cantina al primo piano interrato; il secondo piano interrato e il piano terzo ospitano solo parti comuni e locali tecnici. <strong>Pier Lombardo</strong>: appartamenti in definizione; le superfici riportate sono un'ipotesi provvisoria, in attesa delle tavole definitive.</div>
         </div>
 
         <h4 class="text-xl font-bold text-ink pb-3 mb-5 border-b-2 border-brand">Dati riassuntivi dell'intero stabile</h4>
@@ -1196,7 +1202,7 @@
     // I dati compaiono solo sotto la Tavola Tecnica di ogni piano (non sotto la Pianta Arredata).
     // Ipotesi provvisoria (10 dicembre 2026): una unità per piano, uguale allo stato di fatto; superfici dal rilievo stimato (sottotetti al 35%, balconi al 50%).
     const SHOW_UNITS = true;   // singole unità: per ora ritagliate dalla pianta arredata del piano, in attesa delle tavole delle unità
-    const PROJECT_UNITS = [{"floor": "SG-P00", "name": "1/A", "sup": {"vani_int": 149, "cantina_ncoll": 23.5}, "slpSup": {"abitabili": 114}, "locali": [["cucina", 52], ["camera doppia", 20], ["camera doppia", 17], ["disimpegno", 11], ["bagno", 7], ["disimpegno", 7]], "img": "301_APPARTAMENTO 1-A_PIANO TERRENO_San Gaudenzio.jpg"}, {"floor": "SG-P00", "name": "2/A", "sup": {"vani_int": 156, "cantina_ncoll": 28.7}, "slpSup": {"abitabili": 119}, "locali": [["cucina | pranzo", 49], ["camera doppia", 29], ["camera doppia", 21], ["disimpegno", 12], ["bagno", 5], ["anti bagno", 3]], "img": "302_APPARTAMENTO 2-A_PIANO TERRENO_San Gaudenzio.jpg"}, {"floor": "SG-P00", "name": "3/A", "sup": {"vani_int": 102, "cantina_ncoll": 22.2}, "slpSup": {"abitabili": 83}, "locali": [["cucina | pranzo", 53], ["camera doppia", 22], ["bagno", 5], ["anti bagno", 3]], "img": "303_APPARTAMENTO 3-A_PIANO TERRENO_San Gaudenzio.jpg"}, {"floor": "SG-P00", "name": "4/A", "sup": {"vani_int": 218, "cantina_ncoll": 9.5}, "slpSup": {"abitabili": 179}, "locali": [["soggiorno | pranzo", 130], ["ingresso | studio", 20], ["camera doppia", 18], ["bagno", 6], ["antibagno", 5]], "img": "304_APPARTAMENTO 4-A_PIANO TERRENO_San Gaudenzio.jpg"}, {"floor": "SG-P00", "name": "5/A", "sup": {"vani_int": 126, "cantina_ncoll": 13.2}, "slpSup": {"abitabili": 95}, "locali": [["soggiorno", 44], ["camera doppia", 21], ["camera singola", 12], ["bagno", 8], ["bagno", 5], ["disimpegno", 5]], "img": "305_APPARTAMENTO 5-A_PIANO TERRENO_San Gaudenzio.jpg"}, {"floor": "SG-P00", "name": "6/A", "sup": {"vani_int": 137, "cantina_ncoll": 10.4}, "slpSup": {"abitabili": 101}, "locali": [["soggiorno | pranzo", 38], ["cucina | pranzo", 20], ["camera doppia", 20], ["camera singola", 10], ["disimpegno", 8], ["bagno", 5]], "img": "306_APPARTAMENTO 6-A_PIANO TERRENO_San Gaudenzio.jpg"}, {"floor": "SG-P01", "name": "7/A", "sup": {"vani_int": 242, "balc_com_25": 3.7, "cantina_ncoll": 12.4}, "slpSup": {"abitabili": 194}, "locali": [["soggiorno | pranzo", 93], ["cucina | pranzo", 26], ["camera doppia", 19], ["camera doppia", 16], ["camera singola", 11], ["bagno", 7], ["disimpegno", 7], ["bagno", 7], ["bagno", 5], ["anti bagno", 3]], "img": "307_APPARTAMENTO 7-A_PIANO PRIMO_San Gaudenzio.jpg"}, {"floor": "SG-P01", "name": "8/A", "sup": {"vani_int": 137, "balc_com_25": 2.1, "cantina_ncoll": 10.1}, "slpSup": {"abitabili": 115}, "locali": [["soggiorno", 62], ["camera doppia", 23], ["camera singola", 12], ["bagno", 6], ["disimpegno", 6], ["bagno", 4], ["anti bagno", 2]], "img": "308_APPARTAMENTO 8-A_PIANO PRIMO_San Gaudenzio.jpg"}, {"floor": "SG-P01", "name": "9/A", "sup": {"vani_int": 216, "cantina_ncoll": 11.3}, "slpSup": {"abitabili": 179}, "locali": [["soggiorno | pranzo", 115], ["ingresso | studio", 17], ["camera doppia", 15], ["camera singola", 11], ["disimpegno", 10], ["antibagno lavanderia", 6], ["bagno", 5]], "img": "309_APPARTAMENTO 9-A_PIANO PRIMO_San Gaudenzio.jpg"}, {"floor": "SG-P01", "name": "10/A", "sup": {"vani_int": 127, "cantina_ncoll": 7.9}, "slpSup": {"abitabili": 106}, "locali": [["cucina", 54], ["camera doppia", 21], ["camera singola", 12], ["anti bagno", 8], ["disimpegno", 6], ["bagno", 5]], "img": "310_APPARTAMENTO 10-A_PIANO PRIMO_San Gaudenzio.jpg"}, {"floor": "SG-P01", "name": "11/A", "sup": {"vani_int": 251, "balc_com_25": 0.7, "cantina_ncoll": 10.5}, "slpSup": {"abitabili": 199}, "locali": [["soggiorno | pranzo", 77], ["camera doppia", 29], ["camera doppia", 21], ["camera doppia", 19], ["cucina | pranzo", 18], ["lavanderia", 10], ["disimpegno", 7], ["bagno", 7], ["bagno", 6], ["disimpegno", 5]], "img": "311_APPARTAMENTO 11-A_PIANO PRIMO_San Gaudenzio.jpg"}, {"floor": "SG-P02", "name": "12/A", "sup": {"vani_int": 243, "cantina_ncoll": 8.8}, "slpSup": {"abitabili": 200}, "locali": [["soggiorno | pranzo", 96], ["cucina", 26], ["camera doppia", 19], ["camera doppia", 16], ["camera doppia", 13], ["disimpegno", 8], ["bagno", 7], ["bagno", 7], ["bagno", 5], ["anti bagno", 3]], "img": "312_APPARTAMENTO 12-A_PIANO SECONDO_San Gaudenzio.jpg"}, {"floor": "SG-P02", "name": "13/A", "sup": {"vani_int": 139, "balc_com_25": 2.1, "cantina_ncoll": 8.1}, "slpSup": {"abitabili": 119}, "locali": [["cucina | pranzo", 63], ["camera doppia", 24], ["camera singola", 13], ["disimpegno", 6], ["bagno", 6], ["bagno", 5], ["anti bagno", 2]], "img": "313_APPARTAMENTO 13-A_PIANO SECONDO_San Gaudenzio.jpg"}, {"floor": "SG-P02", "name": "14/A", "sup": {"vani_int": 242, "cantina_ncoll": 8.5}, "slpSup": {"abitabili": 199}, "locali": [["soggiorno | pranzo", 78], ["camera doppia", 29], ["camera doppia", 21], ["cucina", 19], ["camera doppia", 18], ["bagno", 8], ["disimpegno", 8], ["bagno | lavanderia", 7], ["bagno", 6], ["disimpegno", 5]], "img": "314_APPARTAMENTO 14-A_PIANO SECONDO_San Gaudenzio.jpg"}, {"floor": "PL-S01", "name": "Intero piano", "sup": {"vani_int": 170}, "slpSup": {"abitabili": 22}, "locali": [["cantina", 6], ["cantina", 6], ["cantina", 5], ["cantina", 5]], "img": "213_PROGETTO_PIANTA ARREDATA_PIANO SEMINTERRATO_Pier Lombardo.jpg"}, {"floor": "PL-P00", "name": "Intero piano", "sup": {"vani_int": 133}, "slpSup": {"abitabili": 94}, "locali": [["ufficio", 30], ["ufficio", 21], ["ufficio", 16], ["ufficio", 9], ["antibagno / w.c.", 8], ["ufficio", 7], ["ufficio", 3]], "img": "215_PROGETTO_PIANTA ARREDATA_PIANO TERRENO_Pier Lombardo.jpg"}, {"floor": "PL-P01", "name": "Intero piano", "sup": {"vani_int": 259, "balc_com_25": 20}, "slpSup": {"abitabili": 222}, "locali": [["ufficio", 54], ["ufficio", 43], ["disimpegno", 34], ["ufficio", 23], ["ufficio", 20], ["ufficio", 16], ["disimpegno", 14], ["ufficio", 11], ["disimpegno", 7]], "img": "217_PROGETTO_PIANTA ARREDATA_PIANO PRIMO_Pier Lombardo.jpg"}];
+    const PROJECT_UNITS = [{"floor": "SG-P00", "name": "1", "sup": {"vani_int": 149, "cantina_ncoll": 23.5}, "slpSup": {"abitabili": 114}, "locali": [["cucina", 52], ["camera doppia", 20], ["camera doppia", 17], ["disimpegno", 11], ["bagno", 7], ["disimpegno", 7]], "img": "301_APPARTAMENTO 1_PIANO TERRENO_San Gaudenzio.jpg"}, {"floor": "SG-P00", "name": "2", "sup": {"vani_int": 156, "cantina_ncoll": 28.7}, "slpSup": {"abitabili": 119}, "locali": [["cucina | pranzo", 49], ["camera doppia", 29], ["camera doppia", 21], ["disimpegno", 12], ["bagno", 5], ["anti bagno", 3]], "img": "302_APPARTAMENTO 2_PIANO TERRENO_San Gaudenzio.jpg"}, {"floor": "SG-P00", "name": "3", "sup": {"vani_int": 102, "cantina_ncoll": 22.2}, "slpSup": {"abitabili": 83}, "locali": [["cucina | pranzo", 53], ["camera doppia", 22], ["bagno", 5], ["anti bagno", 3]], "img": "303_APPARTAMENTO 3_PIANO TERRENO_San Gaudenzio.jpg"}, {"floor": "SG-P00", "name": "4", "sup": {"vani_int": 218, "cantina_ncoll": 9.5}, "slpSup": {"abitabili": 179}, "locali": [["soggiorno | pranzo", 130], ["ingresso | studio", 20], ["camera doppia", 18], ["bagno", 6], ["antibagno", 5]], "img": "304_APPARTAMENTO 4_PIANO TERRENO_San Gaudenzio.jpg"}, {"floor": "SG-P00", "name": "5", "sup": {"vani_int": 126, "cantina_ncoll": 13.2}, "slpSup": {"abitabili": 95}, "locali": [["soggiorno", 44], ["camera doppia", 21], ["camera singola", 12], ["bagno", 8], ["bagno", 5], ["disimpegno", 5]], "img": "305_APPARTAMENTO 5_PIANO TERRENO_San Gaudenzio.jpg"}, {"floor": "SG-P00", "name": "6", "sup": {"vani_int": 137, "cantina_ncoll": 10.4}, "slpSup": {"abitabili": 101}, "locali": [["soggiorno | pranzo", 38], ["cucina | pranzo", 20], ["camera doppia", 20], ["camera singola", 10], ["disimpegno", 8], ["bagno", 5]], "img": "306_APPARTAMENTO 6_PIANO TERRENO_San Gaudenzio.jpg"}, {"floor": "SG-P01", "name": "7", "sup": {"vani_int": 242, "balc_com_25": 3.7, "cantina_ncoll": 12.4}, "slpSup": {"abitabili": 194}, "locali": [["soggiorno | pranzo", 93], ["cucina | pranzo", 26], ["camera doppia", 19], ["camera doppia", 16], ["camera singola", 11], ["bagno", 7], ["disimpegno", 7], ["bagno", 7], ["bagno", 5], ["anti bagno", 3]], "img": "307_APPARTAMENTO 7_PIANO PRIMO_San Gaudenzio.jpg"}, {"floor": "SG-P01", "name": "8", "sup": {"vani_int": 137, "balc_com_25": 2.1, "cantina_ncoll": 10.1}, "slpSup": {"abitabili": 115}, "locali": [["soggiorno", 62], ["camera doppia", 23], ["camera singola", 12], ["bagno", 6], ["disimpegno", 6], ["bagno", 4], ["anti bagno", 2]], "img": "308_APPARTAMENTO 8_PIANO PRIMO_San Gaudenzio.jpg"}, {"floor": "SG-P01", "name": "9", "sup": {"vani_int": 216, "cantina_ncoll": 11.3}, "slpSup": {"abitabili": 179}, "locali": [["soggiorno | pranzo", 115], ["ingresso | studio", 17], ["camera doppia", 15], ["camera singola", 11], ["disimpegno", 10], ["antibagno lavanderia", 6], ["bagno", 5]], "img": "309_APPARTAMENTO 9_PIANO PRIMO_San Gaudenzio.jpg"}, {"floor": "SG-P01", "name": "10", "sup": {"vani_int": 127, "cantina_ncoll": 7.9}, "slpSup": {"abitabili": 106}, "locali": [["cucina", 54], ["camera doppia", 21], ["camera singola", 12], ["anti bagno", 8], ["disimpegno", 6], ["bagno", 5]], "img": "310_APPARTAMENTO 10_PIANO PRIMO_San Gaudenzio.jpg"}, {"floor": "SG-P01", "name": "11", "sup": {"vani_int": 251, "balc_com_25": 0.7, "cantina_ncoll": 10.5}, "slpSup": {"abitabili": 199}, "locali": [["soggiorno | pranzo", 77], ["camera doppia", 29], ["camera doppia", 21], ["camera doppia", 19], ["cucina | pranzo", 18], ["lavanderia", 10], ["disimpegno", 7], ["bagno", 7], ["bagno", 6], ["disimpegno", 5]], "img": "311_APPARTAMENTO 11_PIANO PRIMO_San Gaudenzio.jpg"}, {"floor": "SG-P02", "name": "12", "sup": {"vani_int": 243, "cantina_ncoll": 8.8}, "slpSup": {"abitabili": 200}, "locali": [["soggiorno | pranzo", 96], ["cucina", 26], ["camera doppia", 19], ["camera doppia", 16], ["camera doppia", 13], ["disimpegno", 8], ["bagno", 7], ["bagno", 7], ["bagno", 5], ["anti bagno", 3]], "img": "312_APPARTAMENTO 12_PIANO SECONDO_San Gaudenzio.jpg"}, {"floor": "SG-P02", "name": "13", "sup": {"vani_int": 139, "balc_com_25": 2.1, "cantina_ncoll": 8.1}, "slpSup": {"abitabili": 119}, "locali": [["cucina | pranzo", 63], ["camera doppia", 24], ["camera singola", 13], ["disimpegno", 6], ["bagno", 6], ["bagno", 5], ["anti bagno", 2]], "img": "313_APPARTAMENTO 13_PIANO SECONDO_San Gaudenzio.jpg"}, {"floor": "SG-P02", "name": "14", "sup": {"vani_int": 242, "cantina_ncoll": 8.5}, "slpSup": {"abitabili": 199}, "locali": [["soggiorno | pranzo", 78], ["camera doppia", 29], ["camera doppia", 21], ["cucina", 19], ["camera doppia", 18], ["bagno", 8], ["disimpegno", 8], ["bagno | lavanderia", 7], ["bagno", 6], ["disimpegno", 5]], "img": "314_APPARTAMENTO 14_PIANO SECONDO_San Gaudenzio.jpg"}, {"floor": "PL-S01", "name": "Intero piano", "sup": {"vani_int": 170}, "slpSup": {"abitabili": 22}, "locali": [["cantina", 6], ["cantina", 6], ["cantina", 5], ["cantina", 5]], "img": "213_PROGETTO_PIANTA ARREDATA_PIANO SEMINTERRATO_Pier Lombardo.jpg"}, {"floor": "PL-P00", "name": "Intero piano", "sup": {"vani_int": 133}, "slpSup": {"abitabili": 94}, "locali": [["ufficio", 30], ["ufficio", 21], ["ufficio", 16], ["ufficio", 9], ["antibagno / w.c.", 8], ["ufficio", 7], ["ufficio", 3]], "img": "215_PROGETTO_PIANTA ARREDATA_PIANO TERRENO_Pier Lombardo.jpg"}, {"floor": "PL-P01", "name": "Intero piano", "sup": {"vani_int": 259, "balc_com_25": 20}, "slpSup": {"abitabili": 222}, "locali": [["ufficio", 54], ["ufficio", 43], ["disimpegno", 34], ["ufficio", 23], ["ufficio", 20], ["ufficio", 16], ["disimpegno", 14], ["ufficio", 11], ["disimpegno", 7]], "img": "217_PROGETTO_PIANTA ARREDATA_PIANO PRIMO_Pier Lombardo.jpg"}];
 
 
     const VIEW_LABELS = { arredata: 'Pianta Arredata', tecnica: 'Tavola Tecnica' };
@@ -1204,7 +1210,7 @@
 const state = {
       activeTab: 'trasporti',
       existingMode: 'esistente',
-      filterBuilding: 'ALL',
+      filterBuilding: 'ALL', filterFloor: 'ALL',
       filterView: 'tutte',
       lightbox: { open: false, type: null, itemId: null, unitView: 'arredata', zoom: 1, contentHtml: '', svgRaw: '', filename: 'planimetria.svg' }
     };
@@ -1413,7 +1419,7 @@ const state = {
     // piani della proposta senza appartamenti: cosa contengono (si leggono nelle tavole 201-204 e 211-212)
     const FLOOR_NOTES = {
       'SG-S02': ['Parti comuni', 'Tunnel di collegamento e ripostigli: parti comuni, non comprese nella vendita.'],
-      'SG-S01': ['Cantine degli appartamenti', 'Cantine di pertinenza degli appartamenti 1/A – 14/A: ognuna è compresa nella S.C.V. del suo appartamento (20%).'],
+      'SG-S01': ['Cantine degli appartamenti', 'Cantine di pertinenza degli appartamenti 1 – 14: ognuna è compresa nella S.C.V. del suo appartamento (20%).'],
       'SG-P03': ['Locali tecnici', 'Locale tecnico e locale ascensore: parti comuni, non comprese nella vendita.']
     };
     function apartmentsLine(floorId) {
@@ -1459,25 +1465,26 @@ const state = {
       return `<article id="pp-${fl.id}" class="bento-card bento-card-hover flex flex-col bg-white ${both ? 'xl:col-span-1' : ''}"><div class="p-4 border-b border-line"><div class="flex items-center justify-between gap-2 font-mono-tech text-[11px] uppercase tracking-wider font-semibold"><span class="text-brand">${fl.code} · Proposta progettuale</span><span class="text-ink whitespace-nowrap">${pianoShort(fl.label)}</span></div><h3 class="font-bold text-sm text-ink mt-1">${apartmentsLine(fl.id)}</h3><div class="font-mono-tech text-[10px] text-muted mt-0.5">${BUILDINGS[fl.building].full}</div></div><div class="p-3 sm:p-4 cad-grid-bg-subtle ${both ? 'grid grid-cols-1 md:grid-cols-2 gap-3' : 'max-w-4xl mx-auto w-full'}">${views.map(v => projectPanelHtml(fl, v, h)).join('')}</div>${projectDataHtml(fl, views)}<div class="p-4 border-t border-line flex items-center gap-2 mt-auto"><button onclick="openProjectLightbox('${fl.id}', '${views[0]}')" class="flex-1 inline-flex items-center justify-center gap-1.5 bg-white hover:bg-pearl text-ink border border-ink text-xs font-semibold py-2 px-3 transition-colors cursor-pointer whitespace-nowrap"><i data-lucide="maximize-2" class="w-3.5 h-3.5 text-brand"></i><span>A schermo intero</span></button><button onclick="downloadProjectPlan('${fl.id}', '${views[0]}')" class="inline-flex items-center justify-center gap-1.5 bg-brand hover:bg-brand-hover text-white text-xs font-semibold py-2 px-3.5 transition-colors cursor-pointer whitespace-nowrap"><i data-lucide="download" class="w-3.5 h-3.5"></i><span>Scarica</span></button></div></article>`;
     }
 
+    // proposta progettuale: un solo progetto; pulsanti dei piani (San Gaudenzio e Pier Lombardo) e della vista
+    function floorShort(f) { return `${f.building === 'SG' ? 'San Gaudenzio' : 'Pier Lombardo'} · ${pianoShort(f.label)}`; }
+    function viewsNow() { return state.filterView === 'tutte' ? ['arredata', 'tecnica'] : [state.filterView]; }
     function renderProjectFilters() {
-      const builds = [{ val: 'ALL', label: 'Tutti' }, { val: 'SG', label: 'Via San Gaudenzio' }, { val: 'PL', label: 'Via Pier Lombardo' }];
-      document.getElementById('building-filters').innerHTML = builds.map(b => `<button onclick="setBuildingFilter('${b.val}')" class="px-3 py-1.5 font-mono-tech text-xs font-semibold border transition-colors cursor-pointer whitespace-nowrap ${state.filterBuilding === b.val ? 'bg-brand text-white border-brand' : 'bg-white text-ink border-line hover:border-ink'}">${b.label}</button>`).join('');
-      const views = [{ id: 'tutte', label: 'Arredata + Tecnica' }, { id: 'arredata', label: 'Arredate' }, { id: 'tecnica', label: 'Tavole Tecniche' }];
+      const nv = viewsNow().length, tot = PROJECT_FLOORS.length * nv;
+      const pill = (v, l, on) => `<button onclick="setFloorFilter('${v}')" class="px-3 py-1.5 text-xs font-semibold border transition-colors cursor-pointer whitespace-nowrap ${on ? 'bg-brand text-white border-brand' : 'bg-white text-ink border-line hover:border-ink'}">${l}</button>`;
+      document.getElementById('floor-filters').innerHTML = pill('ALL', `Tutti i piani (${tot})`, state.filterFloor === 'ALL') + PROJECT_FLOORS.map(f => pill(f.id, `${floorShort(f)} (${nv})`, state.filterFloor === f.id)).join('');
+      const views = [{ id: 'tutte', label: 'Tutte' }, { id: 'arredata', label: 'Arredate' }, { id: 'tecnica', label: 'Tecniche' }];
       document.getElementById('view-filters').innerHTML = views.map(v => `<button onclick="setViewFilter('${v.id}')" class="px-3 py-1.5 text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap ${state.filterView === v.id ? 'bg-brand text-white' : 'text-ink hover:bg-pearl'}">${v.label}</button>`).join('');
+      document.getElementById('project-total').textContent = `${PROJECT_FLOORS.length * 2} planimetrie`;
     }
-
+    function floorsShown() { return state.filterFloor === 'ALL' ? PROJECT_FLOORS : PROJECT_FLOORS.filter(f => f.id === state.filterFloor); }
     function renderProjectGrid() {
-      const keys = state.filterBuilding === 'ALL' ? ['SG', 'PL'] : [state.filterBuilding];
-      const count = PROJECT_FLOORS.filter(f => keys.includes(f.building)).length;
-      document.getElementById('project-count').textContent = `${count} piani`;
-      document.getElementById('project-grid').innerHTML = keys.map(key => {
-        const floors = PROJECT_FLOORS.filter(f => f.building === key);
-        return `<div>${buildingHeaderHtml(key, `${floors.length} piani · ${BUILDINGS[key].levels}`)}<div class="grid grid-cols-1 gap-6">${floors.map(projectCardHtml).join('')}</div></div>`;
-      }).join('');
+      const fl = floorsShown(), nv = viewsNow().length;
+      document.getElementById('project-count').textContent = `Visualizzate ${fl.length * nv} di ${PROJECT_FLOORS.length * 2} planimetrie${state.filterFloor === 'ALL' ? '' : ' — ' + floorShort(fl[0])}`;
+      document.getElementById('project-grid').innerHTML = `<div class="grid grid-cols-1 gap-6">${fl.map(projectCardHtml).join('')}</div>`;
       lucide.createIcons();
     }
-
-    function setBuildingFilter(b) { state.filterBuilding = b; renderProjectFilters(); renderProjectGrid(); }
+    function setFloorFilter(v) { state.filterFloor = v; renderProjectFilters(); renderProjectGrid(); }
+    function setBuildingFilter() { setFloorFilter('ALL'); }   // compatibilità: «tutti i piani»
     function setViewFilter(v) { state.filterView = v; renderProjectFilters(); renderProjectGrid(); }
 
 function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFractionDigits: 2 })} mq`; }
@@ -1496,13 +1503,14 @@ function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFrac
     const SCV_SHORT = { vani_comuni: 'muri in comune', balc_com_25: 'balconi', balc_com_ecc: 'balconi oltre 25 mq', balc_ncom_25: 'balconi', balc_ncom_ecc: 'balconi oltre 25 mq', verande: 'verande', cantina_coll: 'cantina', cantina_ncoll: 'cantina', box: 'box', posto_coperto: 'posto auto coperto', posto_scoperto: 'posto auto scoperto', giardino: 'giardino', giardino_ecc: 'giardino (eccedenza)', sgombero: 'locale sgombero', terrazzi: 'terrazzi', ballatoio: 'ballatoio', disimpegno: 'spazi in comproprietà', mansarda_rif: 'mansarda', mansarda_abit: 'mansarda abitabile', mansarda_hrid: 'mansarda h < 1,60 m' };
     const SU_EXCL_RE = /balcon|terrazz|logg|cantin|box|posto auto|sottotett|soffitt|sgombero|soppalco/i;
     const mqR = n => Math.round(n * 100) / 100;
+    function unitLabel(u) { return /^\d+$/.test(String(u.name)) ? 'Appartamento ' + u.name : String(u.name); }
     function scvExplainUnit(u) {
-      if (!u.sup) return `${u.name} = ${formatMq(unitScv(u))}`;
+      if (!u.sup) return `${unitLabel(u)} = ${formatMq(unitScv(u))}`;
       const parts = Object.entries(u.sup).filter(([, mq]) => Number(mq)).map(([k, mq]) => k === 'vani_int' ? `superficie lorda ${formatMq(mq)}` : `${formatMq(compMq(k, mq))} (${COEFF_BY_KEY[k] ? COEFF_BY_KEY[k].o + ' ' : ''}${SCV_SHORT[k] || k})`);
-      return `${u.name} ${parts.join(' + ')} = ${formatMq(mqR(unitScv(u)))}`;
+      return `${unitLabel(u)} ${parts.join(' + ')} = ${formatMq(mqR(unitScv(u)))}`;
     }
     // composizione della S.C.V. senza nome e senza totale (colonna "Composizione S.C.V." delle tabelle di dettaglio)
-    function scvCompText(u) { return scvExplainUnit(u).slice(String(u.name).length).replace(/\s=\s[^=]*$/, '').trim(); }
+    function scvCompText(u) { return scvExplainUnit(u).slice(unitLabel(u).length).replace(/\s=\s[^=]*$/, '').trim(); }
     // esempio di calcolo: la prima unità reale con le superfici; finché non ci sono, l'esempio generico
     function scvExample() {
       const u = PROJECT_UNITS.find(x => x.sup);
@@ -1516,11 +1524,11 @@ function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFrac
       if (!sec || !grid || !PROJECT_UNITS.length) return;
       sec.classList.remove('hidden');
       ['header nav', '#mobileMenu'].forEach(sel => { const m = document.querySelector(sel + ' a[href="#dati-metrature"]'); if (m && !document.querySelector(sel + ' a[href="#unita"]')) { const a = m.cloneNode(false); a.href = '#unita'; a.textContent = 'Singole Unità'; if (sel === '#mobileMenu') a.onclick = toggleMobileMenu; m.parentNode.insertBefore(a, m.closest('.navdd') || m); } });
-      grid.innerHTML = PROJECT_UNITS.filter(u => /\d+\/[A-Z]/.test(u.name)).map((u, i) => {   // solo gli appartamenti (le ipotesi «intero piano» di Via Pier Lombardo restano nelle tabelle)
+      grid.innerHTML = PROJECT_UNITS.filter(u => !/intero piano/i.test(u.name)).map((u, i) => {   // solo gli appartamenti (le ipotesi «intero piano» di Via Pier Lombardo restano nelle tabelle)
         const fl = PROJECT_FLOORS.find(f => f.id === u.floor) || { label: '', building: 'SG' };
-        const pic = u.img ? `<img src="${u.img}" alt="Planimetria ${u.name}" class="w-full aspect-[4/3] object-contain block bg-white" />` : `<div class="h-44 flex items-center justify-center text-xs text-muted bg-pearl">Planimetria in definizione</div>`;
+        const pic = u.img ? `<div onclick="openUnitLightbox('${u.name}')" class="relative group cursor-pointer"><img src="${u.img}" alt="Planimetria appartamento ${u.name}" class="w-full aspect-[4/3] object-contain block bg-white" /><div class="zoom-hint absolute bottom-3 left-1/2 -translate-x-1/2 bg-brand text-white px-2.5 py-1 text-[11px] font-semibold flex items-center gap-1 whitespace-nowrap shadow"><i data-lucide="maximize-2" class="w-3 h-3"></i> A schermo intero</div></div>` : `<div class="h-44 flex items-center justify-center text-xs text-muted bg-pearl">Planimetria in definizione</div>`;
         const rooms = (u.locali || []).map(([n, mq]) => `<div class="flex justify-between gap-2 py-1 border-b border-dashed border-line text-xs"><span>${n}</span><span class="font-mono-tech font-semibold whitespace-nowrap">${formatMq(mq)}</span></div>`).join('');
-        return `<div class="bento-card bg-white flex flex-col"><div class="p-4 border-b border-line"><div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold">Unità ${String(i + 1).padStart(2, '0')} · ${BUILDINGS[fl.building].label} | ${pianoShort(fl.label)}</div><h3 class="text-lg font-bold text-ink mt-1">${u.name}</h3></div><div class="p-3 border-b border-line">${pic}</div><div class="p-4 space-y-3 flex-1">${rooms ? `<div>${rooms}</div>` : ''}<div class="grid grid-cols-2 gap-2"><button type="button" onclick="this.closest('.bento-card').querySelector('.scv-comp').classList.toggle('hidden')" class="text-left border border-line bg-brand-tint p-3 cursor-pointer hover:border-brand"><div class="font-mono-tech text-[10px] uppercase tracking-wider text-brand font-semibold">S.C.V. ▾</div><div class="font-mono-tech text-lg font-semibold text-brand">${formatMq(mqR(unitScv(u)))}</div></button><div class="border border-line p-3"><div class="font-mono-tech text-[10px] uppercase tracking-wider text-muted font-semibold">S.U.</div><div class="font-mono-tech text-lg font-semibold text-ink">${formatMq(mqR(unitSlp(u)))}</div></div></div><div class="scv-comp hidden border border-line bg-pearl p-3 text-xs leading-relaxed"><div>${scvCompText(u)}</div><div class="mt-2 font-semibold text-brand">S.C.V. · superficie commerciale vendibile = ${formatMq(mqR(unitScv(u)))}</div></div></div></div>`;
+        return `<div class="bento-card bg-white flex flex-col"><div class="p-4 border-b border-line"><div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold">Unità ${String(i + 1).padStart(2, '0')} · ${BUILDINGS[fl.building].label} | ${pianoShort(fl.label)}</div><h3 class="text-lg font-bold text-ink mt-1">${unitLabel(u)}</h3></div><div class="p-3 border-b border-line">${pic}</div><div class="p-4 space-y-3 flex-1">${rooms ? `<div>${rooms}</div>` : ''}<div class="grid grid-cols-2 gap-2"><button type="button" onclick="this.closest('.bento-card').querySelector('.scv-comp').classList.toggle('hidden')" class="text-left border border-line bg-brand-tint p-3 cursor-pointer hover:border-brand"><div class="font-mono-tech text-[10px] uppercase tracking-wider text-brand font-semibold">S.C.V. ▾</div><div class="font-mono-tech text-lg font-semibold text-brand">${formatMq(mqR(unitScv(u)))}</div></button><div class="border border-line p-3"><div class="font-mono-tech text-[10px] uppercase tracking-wider text-muted font-semibold">S.U.</div><div class="font-mono-tech text-lg font-semibold text-ink">${formatMq(mqR(unitSlp(u)))}</div></div></div><div class="scv-comp hidden border border-line bg-pearl p-3 text-xs leading-relaxed"><div>${scvCompText(u)}</div><div class="mt-2 font-semibold text-brand">S.C.V. · superficie commerciale vendibile = ${formatMq(mqR(unitScv(u)))}</div></div></div><div class="p-4 border-t border-line flex items-center gap-2"><button onclick="openUnitLightbox('${u.name}')" class="flex-1 inline-flex items-center justify-center gap-1.5 bg-white hover:bg-pearl text-ink border border-ink text-xs font-semibold py-2 px-3 cursor-pointer whitespace-nowrap"><i data-lucide="maximize-2" class="w-3.5 h-3.5 text-brand"></i><span>A schermo intero</span></button><button onclick="downloadUnitPlan('${u.name}')" class="inline-flex items-center justify-center gap-1.5 bg-brand hover:bg-brand-hover text-white text-xs font-semibold py-2 px-3.5 cursor-pointer whitespace-nowrap"><i data-lucide="download" class="w-3.5 h-3.5"></i><span>Scarica</span></button></div></div>`;
       }).join('');
     }
     function projectDataHtml(fl, views) {
@@ -1536,7 +1544,7 @@ function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFrac
       }
       const line = 'block py-1 border-t border-dashed border-line first:border-t-0';
       const scv = units.map(u => `<span class="${line}">${scvExplainUnit(u)}</span>`).join('');
-      const su = units.map(u => `<span class="${line}">${u.name} ${formatMq(mqR(unitSlp(u)))}</span>`).join('');
+      const su = units.map(u => `<span class="${line}">${unitLabel(u)} ${formatMq(mqR(unitSlp(u)))}</span>`).join('');
       const rooms = units.filter(u => Array.isArray(u.locali) && u.locali.length).map(u => {
         let tot = 0;
         const rows = u.locali.map(([n, mq]) => { const ex = SU_EXCL_RE.test(n); if (!ex) tot += Number(mq) || 0; return `<div class="flex justify-between gap-2 py-1 border-b border-dashed border-line text-xs ${ex ? 'text-muted' : 'text-ink'}"><span>${n}${ex ? ' <span class="font-mono-tech text-[9px] uppercase bg-white border border-line px-1 ml-1">escluso S.U.</span>' : ''}</span><span class="font-mono-tech font-semibold whitespace-nowrap">${formatMq(mq)}</span></div>`; }).join('');
@@ -1784,16 +1792,18 @@ function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFrac
     const LB = { list: [], idx: 0, zoom: 1, fitW: 0, drag: null };
     function lbItems(type) {
       if (type === 'existing') return EXISTING_FLOORS.map(f => ({ type: 'existing', id: f.num }));
-      const keys = state.filterBuilding === 'ALL' ? ['SG', 'PL'] : [state.filterBuilding];
+      if (type === 'unit') return PROJECT_UNITS.filter(u => !/intero piano/i.test(u.name) && u.img).map(u => ({ type: 'unit', id: u.name }));
       const views = state.filterView === 'tutte' ? ['arredata', 'tecnica'] : [state.filterView];
       const out = [];
-      PROJECT_FLOORS.filter(f => keys.includes(f.building)).forEach(f => views.forEach(v => { if (f[v]) out.push({ type: 'project', id: f.id, view: v }); }));
+      floorsShown().forEach(f => views.forEach(v => { if (f[v]) out.push({ type: 'project', id: f.id, view: v }); }));
       return out;
     }
     function openExistingLightbox(floorNum) {
       LB.list = lbItems('existing'); LB.idx = Math.max(0, LB.list.findIndex(it => it.id === floorNum));
       showLightboxModal();
     }
+    function openUnitLightbox(name) { LB.list = lbItems('unit'); LB.idx = Math.max(0, LB.list.findIndex(it => it.id === name)); showLightboxModal(); }
+    function downloadUnitPlan(name) { const u = PROJECT_UNITS.find(x => x.name === name); if (!u || !u.img) return; const a = document.createElement('a'); a.href = assetUrl(u.img); a.download = u.img; document.body.appendChild(a); a.click(); document.body.removeChild(a); }
     function openProjectLightbox(floorId, view) {
       LB.list = lbItems('project');
       let i = LB.list.findIndex(it => it.id === floorId && it.view === view);
@@ -1804,7 +1814,15 @@ function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFrac
       const it = LB.list[LB.idx]; if (!it) return;
       const img = document.getElementById('lb-img'), miss = document.getElementById('lb-missing'), toggle = document.getElementById('lb-view-toggle');
       let src, fallback;
-      if (it.type === 'existing') {
+      if (it.type === 'unit') {
+        const u = PROJECT_UNITS.find(x => x.name === it.id), fl = PROJECT_FLOORS.find(f => f.id === u.floor);
+        state.lightbox = { open: true, type: 'unit', itemId: u.name, zoom: 1, svgRaw: '', imgSrc: u.img, filename: u.img };
+        src = u.img; fallback = () => { img.classList.add('hidden'); miss.innerHTML = '<div class="h-[60vh] flex items-center justify-center text-slate-300 text-sm">Planimetria in definizione</div>'; miss.classList.remove('hidden'); };
+        document.getElementById('lb-badge').textContent = 'Singola unità';
+        document.getElementById('lb-title').textContent = `Appartamento ${u.name} (${LB.idx + 1} / ${LB.list.length})`;
+        document.getElementById('lb-subtitle').textContent = `· ${floorShort(fl)} · S.C.V. ${unitScv(u)} mq · S.U. ${unitSlp(u)} mq`;
+        toggle.classList.add('hidden');
+      } else if (it.type === 'existing') {
         const fl = EXISTING_FLOORS.find(f => f.num === it.id), raster = state.existingMode === 'esistente';
         const svg = generateExistingFloorSvg(fl, state.existingMode), svgUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
         state.lightbox = { open: true, type: 'existing', itemId: fl.num, unitView: 'tecniche', zoom: 1, svgRaw: svg, imgSrc: raster ? fl.imgSrc : '', filename: `Palazzo_San_Gaudenzio_${fl.num}_${fl.floor}_${raster ? 'Esistente' : 'Senza_Tramezzi'}.svg` };
@@ -1896,7 +1914,7 @@ function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFrac
     }
 
     function downloadActiveLightboxAsset() {
-      if ((state.lightbox.type === 'project' || (state.lightbox.type === 'existing' && state.existingMode === 'esistente')) && state.lightbox.imgSrc) {
+      if ((state.lightbox.type === 'project' || state.lightbox.type === 'unit' || (state.lightbox.type === 'existing' && state.existingMode === 'esistente')) && state.lightbox.imgSrc) {
         const a = document.createElement('a'); a.href = document.getElementById('lb-img').getAttribute('src') || assetUrl(state.lightbox.imgSrc); a.download = state.lightbox.imgSrc.split('/').pop();
         document.body.appendChild(a); a.click(); document.body.removeChild(a);
       } else if (state.lightbox.type === 'existing' && state.lightbox.svgRaw) {
@@ -2230,7 +2248,11 @@ function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFrac
         '#zona': [['Collegamenti con Milano', 'Centro di Milano'], ['Polo Europeo dei Microchip', 'Primo polo europeo'], ['Per Chi Acquista', 'Per chi acquista per abitare'], ['Storia e Cultura', 'Tra storia, cultura'], ['Una Città in Crescita', 'Una città in crescita']],
         '#stato-attuale': [['Tutte le Planimetrie', '#stato-attuale']].concat(EXISTING_FLOORS.map(function (f) { return [BUILDINGS[f.building].label + ' | ' + pianoShort(f.title), '#sa-' + f.num]; })),
         '#progetto': [['Tutte le Tavole', '#progetto']].concat(PROJECT_FLOORS.map(function (f) { return [BUILDINGS[f.building].label + ' | ' + pianoShort(f.label), '#pp-' + f.id]; })),
-        '#dati-metrature': [['Tabelle dello Stato di Fatto', 'Tabelle Riassuntive dello Stato di Fatto'], ['Situazione Locativa', 'Situazione locativa'], ['Superfici per Piano e Destinazione', 'Le Superfici Attuali'], ['Rilievo dello Stato di Fatto', 'Rilievo dello Stato di Fatto'], ['Dati di Progetto', 'Tabelle riassuntive dati di progetto']]
+        '#dati-metrature': [
+          ['Situazione locativa', null], ['Contratto e canone', 'Situazione locativa'], ['Superfici ufficiali per piano e destinazione', 'Le Superfici Attuali'],
+          ['Stato di fatto', null], ['Riepilogo del rilievo per piano', 'Rilievo dello Stato di Fatto'], ['Dettaglio dei locali · San Gaudenzio', 'Stato di fatto | Via San Gaudenzio'], ['Dettaglio dei locali · Pier Lombardo', 'Stato di fatto | Via Pier Lombardo'],
+          ['Proposta progettuale', null], ["Dati riassuntivi dell'intero stabile", "Dati riassuntivi dell'intero stabile"], ['Composizione S.C.V. e S.U.', 'Composizione della Superficie Commerciale'], ['Dettaglio · San Gaudenzio · Piano terreno', 'Proposta progettuale | Via San Gaudenzio | Piano terreno'], ['Dettaglio · San Gaudenzio · Piano 1°', 'Proposta progettuale | Via San Gaudenzio | Piano 1°'], ['Dettaglio · San Gaudenzio · Piano 2°', 'Proposta progettuale | Via San Gaudenzio | Piano 2°'], ['Dettaglio · Pier Lombardo', 'Proposta progettuale | Via Pier Lombardo'], ['Specchietto coefficienti S.C.V.', 'js:scv'], ['Specchietto S.U.', 'js:slp']
+        ]
       };
       /* una tavola nascosta dai filtri della proposta: si tolgono i filtri prima di andarci */
       function reach(href) {
@@ -2239,7 +2261,7 @@ function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFrac
       }
       var touch = window.matchMedia('(hover: none)').matches;
       function findTarget(sec, text, n) {
-        var hs = sec.querySelectorAll('h2, h3, h4');
+        var hs = sec.querySelectorAll('h2, h3, h4, h5');
         for (var i = 0; i < hs.length; i++) {
           if (hs[i].textContent.replace(/\s+/g, ' ').trim().indexOf(text) === 0) {
             if (!hs[i].id) hs[i].id = 'sub-' + sec.id + '-' + n;
@@ -2251,7 +2273,7 @@ function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFrac
       function build() {
         Object.keys(SUB).forEach(function (href) {
           var sec = document.querySelector(href); if (!sec) return;
-          var items = SUB[href].map(function (it, n) { if (it[1].charAt(0) === '#') return it; var t = findTarget(sec, it[1], n + 1); return t ? [it[0], t] : null; }).filter(Boolean);
+          var items = SUB[href].map(function (it, n) { if (it[1] === null || it[1].charAt(0) === '#' || it[1].indexOf('js:') === 0) return it; var t = findTarget(sec, it[1], n + 1); return t ? [it[0], t] : null; }).filter(Boolean);
           if (!items.length) return;
           // menu desktop
           var a = document.querySelector('header nav a[href="' + href + '"]');
@@ -2260,7 +2282,10 @@ function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFrac
             a.parentNode.insertBefore(wrap, a); wrap.appendChild(a);
             a.insertAdjacentHTML('beforeend', '<span class="navdd-caret">▾</span>');
             var menu = document.createElement('div'); menu.className = 'navdd-menu';
-            items.forEach(function (it) { var l = document.createElement('a'); l.href = it[1]; l.textContent = it[0]; l.addEventListener('click', function (ev) { wrap.classList.remove('open'); if (/^#(pp|sa)-/.test(it[1])) { ev.preventDefault(); reach(it[1]); } }); menu.appendChild(l); });
+            items.forEach(function (it) {
+              if (it[1] === null) { var h = document.createElement('div'); h.className = 'navdd-sep'; h.textContent = it[0]; menu.appendChild(h); return; }
+              var l = document.createElement('a'); l.href = it[1].indexOf('js:') === 0 ? '#' : it[1]; l.textContent = it[0]; if (items.some(function (x) { return x[1] === null; })) l.className = 'navdd-in';
+              l.addEventListener('click', function (ev) { wrap.classList.remove('open'); if (it[1].indexOf('js:') === 0) { ev.preventDefault(); openInfoModal(it[1].slice(3)); } else if (/^#(pp|sa)-/.test(it[1])) { ev.preventDefault(); reach(it[1]); } }); menu.appendChild(l); });
             wrap.appendChild(menu);
             a.addEventListener('click', function (e) {
               if (touch && !wrap.classList.contains('open')) {
@@ -2274,7 +2299,10 @@ function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFrac
           var m = document.querySelector('#mobileMenu a[href="' + href + '"]');
           if (m) {
             var box = document.createElement('div'); box.className = 'mob-sub hidden';
-            items.forEach(function (it) { var l = document.createElement('a'); l.href = it[1]; l.textContent = it[0]; l.className = 'block px-3 py-1.5 text-sm text-muted hover:bg-pearl'; l.addEventListener('click', function (ev) { toggleMobileMenu(); if (/^#(pp|sa)-/.test(it[1])) { ev.preventDefault(); setTimeout(function () { reach(it[1]); }, 30); } }); box.appendChild(l); });
+            items.forEach(function (it) {
+              if (it[1] === null) { var h = document.createElement('div'); h.className = 'px-3 pt-2 pb-0.5 font-mono-tech text-[10px] uppercase tracking-wider text-brand font-semibold'; h.textContent = it[0]; box.appendChild(h); return; }
+              var l = document.createElement('a'); l.href = it[1].indexOf('js:') === 0 ? '#' : it[1]; l.textContent = it[0]; l.className = 'block px-3 py-1.5 text-sm text-muted hover:bg-pearl';
+              l.addEventListener('click', function (ev) { toggleMobileMenu(); if (it[1].indexOf('js:') === 0) { ev.preventDefault(); openInfoModal(it[1].slice(3)); } else if (/^#(pp|sa)-/.test(it[1])) { ev.preventDefault(); setTimeout(function () { reach(it[1]); }, 30); } }); box.appendChild(l); });
             m.insertAdjacentElement('afterend', box);
             m.insertAdjacentHTML('beforeend', ' <span class="navdd-caret">▾</span>');
             m.onclick = function (e) {
