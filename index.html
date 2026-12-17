@@ -4,7 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Palazzo San Gaudenzio — Via San Gaudenzio 21, 28100 - Novara | DHOMET Immobiliare</title>
-  <style>html{font-variant-emoji:text}</style>
+  <style>html{font-variant-emoji:text}    .two-col p { margin: 0 0 .9rem; break-inside: avoid; }
+    @media (min-width: 1024px) { .two-col { column-count: 2; column-gap: 2.5rem; } }
+  </style>
   <script>
   /* Immagini: si cercano accanto alla pagina (su GitHub stanno nella radice) e, se mancano, nella cartella images/ (come nella cartella SITO del computer). */
   (function () {
@@ -181,8 +183,11 @@
           <p class="text-sm text-muted leading-relaxed text-justify mb-3">
             Proprietà di prestigio nella parte nord del centro storico di Novara, direttamente davanti alla <strong class="text-ink">Basilica di San Gaudenzio</strong>. Il progetto la riconverte in <strong class="text-ink">residenze</strong>: <strong class="text-ink">14 appartamenti</strong> nell'edificio principale su <strong class="text-ink">Via San Gaudenzio</strong>, ognuno con la sua cantina, distribuiti tra piano terreno, primo e secondo piano.
           </p>
+          <p class="text-sm text-muted leading-relaxed text-justify mb-3">
+            Completa la proprietà l'edificio confinante su <strong class="text-ink">Via Pier Lombardo</strong>, a cui si accede dall'androne di Via San Gaudenzio: in progetto ospiterà <strong class="text-ink">2 appartamenti</strong>, ora in definizione. I due edifici si affacciano su <strong class="text-ink">2 cortili interni privati</strong>.
+          </p>
           <p class="text-sm text-muted leading-relaxed text-justify mb-6">
-            Completa la proprietà l'edificio confinante su <strong class="text-ink">Via Pier Lombardo</strong>, a cui si accede dall'androne di Via San Gaudenzio: i suoi appartamenti sono in definizione. I due edifici si affacciano su <strong class="text-ink">2 cortili interni privati</strong>.
+            Il palazzo conserva il suo carattere storico, con facciate ottocentesche, portali ad arco e <strong class="text-ink">soffitti a cassettoni lignei</strong> al piano nobile. Gli appartamenti di Via San Gaudenzio vanno da <strong class="text-ink">83 a 200 mq</strong> di superficie utile, con capitolato personalizzabile e opzione <strong class="text-ink">«chiavi in mano»</strong> per riceverli già arredati.
           </p>
         </div>
       </div>
@@ -278,51 +283,61 @@
         </div>
       </div>
 
-      <!-- ARCHITETTURA E APPARTAMENTI (come Via Sacchi) -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-        <div class="lg:col-span-7 bento-card p-6 sm:p-8 bg-white">
-          <div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold mb-1">Il progetto · Gli appartamenti</div>
-          <h3 class="text-xl sm:text-2xl font-bold text-ink mb-4">Architettura storica e nuovi appartamenti funzionali</h3>
-          <div class="space-y-3.5 text-sm text-muted leading-relaxed text-justify">
+      <!-- ARCHITETTURA E APPARTAMENTI: testo + piani in orizzontale -->
+      <div class="bento-card p-6 sm:p-8 bg-white">
+        <div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold mb-1">Il progetto · Gli appartamenti</div>
+        <h3 class="text-xl sm:text-2xl font-bold text-ink mb-4">Architettura storica e nuovi appartamenti funzionali</h3>
+        <div class="two-col text-sm text-muted leading-relaxed text-justify">
             <p>Affacciato sulla Basilica di San Gaudenzio, il palazzo conserva il suo valore architettonico e si rinnova all'interno per rispondere alle esigenze dell'abitare di oggi: <strong class="text-ink">14 appartamenti</strong> su Via San Gaudenzio, distribuiti su tre piani attorno ai cortili interni, ognuno con la sua <strong class="text-ink">cantina</strong>.</p>
             <p>Il <strong class="text-ink">piano terreno</strong> ospita sei appartamenti (1 – 6), con altezze da <strong class="text-ink">3,05</strong> a <strong class="text-ink">3,93 metri</strong>: dal bilocale di <strong class="text-ink">83 mq</strong> di superficie utile all'appartamento 4, di <strong class="text-ink">179 mq</strong>, con un soggiorno di <strong class="text-ink">130 mq</strong>.</p>
             <p>Il <strong class="text-ink">primo piano</strong> è il piano nobile, con <strong class="text-ink">soffitti storici a cassettoni lignei</strong> e altezze fino a <strong class="text-ink">3,75 metri</strong>: cinque appartamenti (7 – 11) da <strong class="text-ink">106</strong> a <strong class="text-ink">199 mq</strong> di superficie utile, tre dei quali con balcone.</p>
             <p>Il <strong class="text-ink">secondo piano</strong> accoglie tre grandi appartamenti (12 – 14) da <strong class="text-ink">119</strong> a <strong class="text-ink">200 mq</strong>, con tre camere nei tagli maggiori.</p>
-            <p>Completa il progetto l'edificio su <strong class="text-ink">Via Pier Lombardo</strong>, a cui si accede dall'androne di Via San Gaudenzio: i suoi appartamenti sono in definizione.</p>
+            <p>Completa il progetto l'edificio su <strong class="text-ink">Via Pier Lombardo</strong>, a cui si accede dall'androne di Via San Gaudenzio: in progetto ospiterà <strong class="text-ink">2 appartamenti</strong>, ora in definizione.</p>
           </div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-5 border-t border-l border-line">
+        <div class="bg-white border-r border-b border-line p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3"><span class="font-mono-tech text-[11px] font-semibold px-2 py-0.5 bg-pearl text-ink border border-line whitespace-nowrap">P00 · TERRENO</span><span class="font-mono-tech text-[11px] font-semibold text-brand whitespace-nowrap">H. 3,05–3,93 m</span></div>
+            <h3 class="font-bold text-base text-ink mb-2">Sei appartamenti sui cortili</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed text-justify mb-4">Appartamenti 1 – 6: dal bilocale di 83 mq di superficie utile all'appartamento 4, di 179 mq, con un soggiorno di 130 mq.</p>
+          </div>
+          <div class="pt-3 border-t border-line space-y-1 font-mono-tech text-[11px] text-ink"><div class="flex justify-between"><span class="text-muted">S.C.V. piano:</span><span class="whitespace-nowrap">910 mq</span></div><div class="flex justify-between"><span class="text-muted">S.U. piano:</span><span class="whitespace-nowrap">691 mq</span></div></div>
         </div>
-        <div class="lg:col-span-5 p-6 sm:p-8 bg-brand text-white flex flex-col">
-          <h3 class="text-xl sm:text-2xl font-bold mb-4 pb-4 border-b border-white/20">Articolazione dei piani</h3>
-          <div class="space-y-2.5">
-            <div class="border border-white/15 bg-white/5 px-4 py-3.5 items-center gap-3" style="display:grid;grid-template-columns:96px 1fr auto">
-              <span class="font-mono-tech text-[11px] font-bold uppercase" style="color:#B7E4C7">Piano 2°</span>
-              <div><div class="text-sm font-bold text-white leading-snug">Tre grandi appartamenti</div><div class="text-xs text-white/70 leading-snug mt-0.5">Appartamenti 12 – 14 · da 119 a 200 mq di S.U.</div></div>
-              <span class="font-mono-tech text-[11px] font-semibold text-right" style="color:#B7E4C7">h 2,87 – 3,70 m</span>
-            </div>
-            <div class="border border-white/15 bg-white/5 px-4 py-3.5 items-center gap-3" style="display:grid;grid-template-columns:96px 1fr auto">
-              <span class="font-mono-tech text-[11px] font-bold uppercase" style="color:#B7E4C7">Piano 1°</span>
-              <div><div class="text-sm font-bold text-white leading-snug">Piano nobile a cassettoni</div><div class="text-xs text-white/70 leading-snug mt-0.5">Appartamenti 7 – 11 · da 106 a 199 mq di S.U.</div></div>
-              <span class="font-mono-tech text-[11px] font-semibold text-right" style="color:#B7E4C7">h fino a 3,75 m</span>
-            </div>
-            <div class="border border-white/15 bg-white/5 px-4 py-3.5 items-center gap-3" style="display:grid;grid-template-columns:96px 1fr auto">
-              <span class="font-mono-tech text-[11px] font-bold uppercase" style="color:#B7E4C7">Piano terreno</span>
-              <div><div class="text-sm font-bold text-white leading-snug">Sei appartamenti sui cortili</div><div class="text-xs text-white/70 leading-snug mt-0.5">Appartamenti 1 – 6 · da 83 a 179 mq di S.U.</div></div>
-              <span class="font-mono-tech text-[11px] font-semibold text-right" style="color:#B7E4C7">h 3,05 – 3,93 m</span>
-            </div>
-            <div class="border border-white/15 bg-white/5 px-4 py-3.5 items-center gap-3" style="display:grid;grid-template-columns:96px 1fr auto">
-              <span class="font-mono-tech text-[11px] font-bold uppercase" style="color:#B7E4C7">Interrati</span>
-              <div><div class="text-sm font-bold text-white leading-snug">Cantine e passaggio ipogeo</div><div class="text-xs text-white/70 leading-snug mt-0.5">Al primo seminterrato le cantine degli appartamenti 1 – 14</div></div>
-              <span class="font-mono-tech text-[11px] font-semibold text-right" style="color:#B7E4C7"></span>
-            </div>
-            <div class="border border-white/15 bg-white/5 px-4 py-3.5 items-center gap-3" style="display:grid;grid-template-columns:96px 1fr auto">
-              <span class="font-mono-tech text-[11px] font-bold uppercase" style="color:#B7E4C7">Pier Lombardo</span>
-              <div><div class="text-sm font-bold text-white leading-snug">Edificio su Via Pier Lombardo</div><div class="text-xs text-white/70 leading-snug mt-0.5">Seminterrato, piano terreno e primo piano · appartamenti in definizione</div></div>
-              <span class="font-mono-tech text-[11px] font-semibold text-right" style="color:#B7E4C7"></span>
-            </div>
+        <div class="bg-white border-r border-b border-line p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3"><span class="font-mono-tech text-[11px] font-semibold px-2 py-0.5 bg-pearl text-ink border border-line whitespace-nowrap">P01 · PIANO 1°</span><span class="font-mono-tech text-[11px] font-semibold text-brand whitespace-nowrap">H. fino a 3,75 m</span></div>
+            <h3 class="font-bold text-base text-ink mb-2">Piano nobile a cassettoni</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed text-justify mb-4">Appartamenti 7 – 11, da 106 a 199 mq di superficie utile, sotto i soffitti storici a cassettoni lignei; tre hanno un balcone.</p>
           </div>
-          <p class="text-[11px] text-white/60 mt-4">S.U. = superficie utile. Altezze dal rilievo dello stato di fatto.</p>
+          <div class="pt-3 border-t border-line space-y-1 font-mono-tech text-[11px] text-ink"><div class="flex justify-between"><span class="text-muted">S.C.V. piano:</span><span class="whitespace-nowrap">987 mq</span></div><div class="flex justify-between"><span class="text-muted">S.U. piano:</span><span class="whitespace-nowrap">793 mq</span></div></div>
+        </div>
+        <div class="bg-white border-r border-b border-line p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3"><span class="font-mono-tech text-[11px] font-semibold px-2 py-0.5 bg-pearl text-ink border border-line whitespace-nowrap">P02 · PIANO 2°</span><span class="font-mono-tech text-[11px] font-semibold text-brand whitespace-nowrap">H. 2,87–3,70 m</span></div>
+            <h3 class="font-bold text-base text-ink mb-2">Tre grandi appartamenti</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed text-justify mb-4">Appartamenti 12 – 14, da 119 a 200 mq di superficie utile, con tre camere nei tagli maggiori.</p>
+          </div>
+          <div class="pt-3 border-t border-line space-y-1 font-mono-tech text-[11px] text-ink"><div class="flex justify-between"><span class="text-muted">S.C.V. piano:</span><span class="whitespace-nowrap">631 mq</span></div><div class="flex justify-between"><span class="text-muted">S.U. piano:</span><span class="whitespace-nowrap">518 mq</span></div></div>
+        </div>
+        <div class="bg-white border-r border-b border-line p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3"><span class="font-mono-tech text-[11px] font-semibold px-2 py-0.5 bg-ink text-white whitespace-nowrap">S01 / S02 · INT.</span><span class="font-mono-tech text-[11px] font-semibold text-brand whitespace-nowrap">14 cantine</span></div>
+            <h3 class="font-bold text-base text-ink mb-2">Cantine e passaggio ipogeo</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed text-justify mb-4">Al primo seminterrato la cantina di ogni appartamento, compresa nella sua S.C.V. al 20%; al secondo un passaggio ipogeo collega i fabbricati.</p>
+          </div>
+          <div class="pt-3 border-t border-line space-y-1 font-mono-tech text-[11px] text-ink"><div class="flex justify-between"><span class="text-muted">Cantine:</span><span class="whitespace-nowrap">appartamenti 1 – 14</span></div><div class="flex justify-between"><span class="text-muted">Collegamento:</span><span class="whitespace-nowrap">passaggio ipogeo</span></div></div>
+        </div>
+        <div class="bg-white border-r border-b border-line p-5 flex flex-col justify-between md:col-span-2 xl:col-span-1">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3"><span class="font-mono-tech text-[11px] font-semibold px-2 py-0.5 bg-pearl text-ink border border-line whitespace-nowrap">PIER LOMBARDO</span><span class="font-mono-tech text-[11px] font-semibold text-brand whitespace-nowrap">3 livelli</span></div>
+            <h3 class="font-bold text-base text-ink mb-2">Edificio su Via Pier Lombardo</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed text-justify mb-4">Seminterrato, piano terreno e primo piano, a cui si accede dall'androne di Via San Gaudenzio: in progetto 2 appartamenti.</p>
+          </div>
+          <div class="pt-3 border-t border-line space-y-1 font-mono-tech text-[11px] text-ink"><div class="flex justify-between"><span class="text-muted">Appartamenti:</span><span class="whitespace-nowrap">2 · in definizione</span></div><div class="flex justify-between"><span class="text-muted">Accesso:</span><span class="whitespace-nowrap">da Via San Gaudenzio</span></div></div>
         </div>
       </div>
+      <p class="text-[11px] text-muted -mt-3 lg:-mt-5">S.C.V. = superficie commerciale vendibile, S.U. = superficie utile. Altezze dal rilievo dello stato di fatto.</p>
 
       <!-- I PUNTI DI FORZA -->
       <div class="bento-card p-6 sm:p-8 bg-white">
@@ -471,7 +486,7 @@
         <div class="bento-card p-6 sm:p-8 bg-pearl/40">
           <div class="flex flex-wrap items-center justify-between gap-3 border-b border-line pb-4 mb-5">
             <div class="flex items-center gap-3"><div class="w-9 h-9 bg-ink text-white flex items-center justify-center"><i data-lucide="trending-up" class="w-4 h-4"></i></div><div><div class="font-mono-tech text-[11px] uppercase text-muted">Profilo Investitore</div><h3 class="text-lg font-bold text-ink">Per chi acquista a reddito / investimento</h3></div></div>
-            <span class="font-mono-tech text-xs px-2.5 py-1 bg-brand-tint border border-brand/30 text-brand font-semibold whitespace-nowrap">14 appartamenti di progetto</span>
+            <span class="font-mono-tech text-xs px-2.5 py-1 bg-brand-tint border border-brand/30 text-brand font-semibold whitespace-nowrap">16 appartamenti di progetto</span>
           </div>
           <ul class="space-y-3 text-sm text-muted text-justify">
             <li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Vulcan Project — Silicon Box (3,2 Mld € · 1.600+ posti di lavoro):</strong> Il più grande investimento di una multinazionale asiatica in Italia (sostegno 1,3 Mld € Invitalia, Open EU Foundry su 60 ettari ad Agognate, cantieri 2027) porterà 1.600 addetti diretti e migliaia nell'indotto, creando un'eccezionale necessità di nuove abitazioni e locazioni executive in centro.</span></li>
@@ -479,7 +494,7 @@
             <li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Università e Ricerca:</strong> Università del Piemonte Orientale (3 facoltà, 17 corsi di laurea), sedi di Politecnico di Torino, UniMi ed eCampus a 4–10 minuti a piedi, in costante sinergia formativa con il nuovo polo dei semiconduttori.</span></li>
             <li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Commercio, tessile e moda:</strong> Distretto del commercio e uno dei principali poli di ricerca e sviluppo nel settore tessile e moda in Italia, con elevata attrattività per manager e consulenti.</span></li>
             <li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Turismo ed enogastronomia:</strong> Offerta ricettiva in espansione e forte richiamo culturale ed enogastronomico (vini delle Colline, riso Arborio, teatri e musei del centro).</span></li>
-            <li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Tagli per abitare e per investire:</strong> Un unico progetto di riconversione residenziale sui due edifici (Via San Gaudenzio e Via Pier Lombardo), con appartamenti da 83 a 200 mq di superficie utile, adatti sia all'abitazione sia alla locazione.</span></li>
+            <li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i><span><strong class="text-ink">Tagli per abitare e per investire:</strong> Un unico progetto di riconversione residenziale sui due edifici (Via San Gaudenzio e Via Pier Lombardo), con 16 appartamenti (14 su Via San Gaudenzio, da 83 a 200 mq di superficie utile, e 2 su Via Pier Lombardo), adatti sia all'abitazione sia alla locazione.</span></li>
           </ul>
         </div>
       </div>
@@ -615,7 +630,7 @@
         </div>
       </div>
       <div class="bento-card bg-brand text-white p-5 sm:p-6 mb-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <div><div class="font-mono-tech text-[11px] uppercase tracking-widest text-white/70 font-semibold mb-1">Un unico progetto · San Gaudenzio e Pier Lombardo</div><h3 class="text-xl sm:text-2xl font-bold">Proposta progettuale</h3><p class="text-sm text-white/85 mt-1 max-w-3xl">Riconversione residenziale dell'intera proprietà: 14 appartamenti su San Gaudenzio, Pier Lombardo in definizione. Per ogni piano la pianta arredata e la tavola tecnica, dal piano più basso.</p></div>
+        <div><div class="font-mono-tech text-[11px] uppercase tracking-widest text-white/70 font-semibold mb-1">Un unico progetto · San Gaudenzio e Pier Lombardo</div><h3 class="text-xl sm:text-2xl font-bold">Proposta progettuale</h3><p class="text-sm text-white/85 mt-1 max-w-3xl">Riconversione residenziale dell'intera proprietà: 14 appartamenti su San Gaudenzio e 2 su Pier Lombardo, questi ultimi in definizione. Per ogni piano la pianta arredata e la tavola tecnica, dal piano più basso.</p></div>
         <span id="project-total" class="font-mono-tech text-xs font-semibold px-3 py-1.5 bg-white text-brand whitespace-nowrap self-start md:self-center">-- planimetrie</span>
       </div>
       <div class="bento-card bg-pearl p-3 sm:p-4 mb-3 flex flex-col xl:flex-row xl:items-center justify-between gap-3">
@@ -743,7 +758,7 @@
           <div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-2">Proposta Progettuale · San Gaudenzio e Pier Lombardo</div>
           <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Tabelle riassuntive dati di progetto</h3>
           <p class="text-sm text-muted mt-2 max-w-3xl">Quadro sinottico della proposta progettuale per edificio e per singolo piano, con confronto diretto tra Superficie Commerciale Vendibile (S.C.V.) e Superficie Utile (S.U.). Prima Via San Gaudenzio, poi Via Pier Lombardo.</p>
-          <div class="text-sm text-ink bg-brand-tint border-l-4 border-brand px-4 py-3 mt-4 max-w-3xl leading-relaxed">Un unico progetto di riconversione residenziale per tutta la proprietà, che si sviluppa su due vie. <strong>San Gaudenzio</strong>: 14 appartamenti (1 – 14) ai piani terreno, primo e secondo, ciascuno con la sua cantina al primo piano interrato; il secondo piano interrato e il piano terzo ospitano solo parti comuni e locali tecnici. <strong>Pier Lombardo</strong>: appartamenti in definizione; le superfici riportate sono un'ipotesi provvisoria, in attesa delle tavole definitive.</div>
+          <div class="text-sm text-ink bg-brand-tint border-l-4 border-brand px-4 py-3 mt-4 max-w-3xl leading-relaxed">Un unico progetto di riconversione residenziale per tutta la proprietà, che si sviluppa su due vie. <strong>San Gaudenzio</strong>: 14 appartamenti (1 – 14) ai piani terreno, primo e secondo, ciascuno con la sua cantina al primo piano interrato; il secondo piano interrato e il piano terzo ospitano solo parti comuni e locali tecnici. <strong>Pier Lombardo</strong>: 2 appartamenti, in definizione; le superfici riportate sono un'ipotesi provvisoria, in attesa delle tavole definitive.</div>
         </div>
 
         <h4 class="text-xl font-bold text-ink pb-3 mb-5 border-b-2 border-brand">Dati riassuntivi dell'intero stabile</h4>
@@ -869,7 +884,7 @@
           <div class="sm:whitespace-nowrap">Progetto: CROTTI STP — <a href="https://maps.google.com/maps?t=k&q=Corso+Duca+degli+Abruzzi+27,+10129+Torino&z=18" target="_blank" rel="noopener noreferrer" class="hover:text-white underline whitespace-nowrap">Corso Duca degli Abruzzi 27, 10129 - Torino ↗︎</a></div>
         </div>
       </div>
-      <div class="font-mono-tech text-[11px] text-slate-400 lg:whitespace-nowrap">14 appartamenti di progetto · Via San Gaudenzio 21, 28100 - Novara</div>
+      <div class="font-mono-tech text-[11px] text-slate-400 lg:whitespace-nowrap">16 appartamenti di progetto · Via San Gaudenzio 21, 28100 - Novara</div>
     </div>
   </footer>
 <!-- MODALE LIGHTBOX: planimetrie a schermo intero -->
