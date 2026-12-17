@@ -6,7 +6,12 @@
   <title>Palazzo San Gaudenzio — Via San Gaudenzio 19-21, 28100 - Novara | DHOMET Immobiliare</title>
   <style>html{font-variant-emoji:text}    .two-col p { margin: 0 0 .9rem; break-inside: avoid; }
     @media (min-width: 1024px) { .two-col { column-count: 2; column-gap: 2.5rem; } }
-    </style>
+        /* due colonne che si riempiono dall'alto, senza buchi: ogni blocco resta intero */
+    .cols2 { column-gap: 1.5rem; } .cols2 > * { break-inside: avoid; margin-bottom: 1.5rem; }
+    .cols2-md { column-gap: 2rem; } .cols2-md > * { margin-bottom: 0; }
+    @media (min-width: 768px) { .cols2-md { column-count: 2; } }
+    @media (min-width: 1024px) { .cols2 { column-count: 2; } }
+  </style>
   <script>
   /* Immagini: si cercano accanto alla pagina (su GitHub stanno nella radice) e, se mancano, nella cartella images/ (come nella cartella SITO del computer). */
   (function () {
@@ -660,7 +665,7 @@
       <div>
         <div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-2">05 / Stato di Fatto, Situazione Locativa &amp; Proposta Progettuale</div>
         <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Dati & Metrature</h2>
-        <button type="button" onclick="downloadTablesPdf()" class="mt-4 inline-flex items-center gap-2 bg-brand hover:bg-brand-hover text-white text-sm font-semibold px-4 py-2.5 cursor-pointer"><i data-lucide="file-down" class="w-4 h-4"></i><span>Scarica tutte le tabelle (PDF)</span><span class="font-normal text-white/80 text-xs" id="tablesPdfInfo">· 18 pagine · previa accettazione dell'accordo di riservatezza</span></button>
+        <button type="button" onclick="downloadTablesPdf()" class="mt-4 inline-flex items-center gap-2 bg-brand hover:bg-brand-hover text-white text-sm font-semibold px-4 py-2.5 cursor-pointer"><i data-lucide="file-down" class="w-4 h-4"></i><span>Scarica tutte le tabelle (PDF)</span><span class="font-normal text-white/80 text-xs" id="tablesPdfInfo">· 14 pagine · previa accettazione dell'accordo di riservatezza</span></button>
       </div>
 
       <div class="mb-6">
@@ -685,7 +690,7 @@
             </table>
           </div>
         </div>
-        <div id="survey-floors" class="space-y-6 mt-6"></div>
+        <div id="survey-floors" class="cols2 mt-6"></div>
       </div>
 
       <div id="dm-situazione-locativa" class="scroll-mt-20 pt-2"><h4 class="text-xl font-bold text-ink">Situazione locativa — contratto in essere e superfici ufficiali</h4></div>
@@ -997,7 +1002,7 @@
       <h3 class="text-xl font-bold text-ink mb-2">Richiedi Dossier Completo & Info</h3>
       <p class="text-sm text-muted mb-6">Operazione di ristrutturazione e vendita a cura di <strong>DHOMET Immobiliare</strong> (info@dhomet.com · +39 011 0262860); progettazione a cura di <strong>CROTTI STP</strong> (bragacrotti@gmail.com · +39 349 3416640).</p>
       <button type="button" onclick="downloadDossierPdf()" class="w-full mb-6 inline-flex items-center justify-between gap-3 bg-brand hover:bg-brand-hover text-white px-4 py-3 transition-colors cursor-pointer text-left">
-        <span class="flex items-center gap-3"><i data-lucide="file-down" class="w-5 h-5 shrink-0"></i><span><span class="block text-sm font-semibold">Scarica il dossier (PDF)</span><span class="block text-[11px] text-white/80">70 pagine · previa accettazione dell'accordo di riservatezza</span></span></span>
+        <span class="flex items-center gap-3"><i data-lucide="file-down" class="w-5 h-5 shrink-0"></i><span><span class="block text-sm font-semibold">Scarica il dossier (PDF)</span><span class="block text-[11px] text-white/80">68 pagine · previa accettazione dell'accordo di riservatezza</span></span></span>
         <i data-lucide="arrow-down-to-line" class="w-4 h-4 shrink-0"></i>
       </button>
       <div class="font-mono-tech text-[11px] uppercase tracking-wider text-muted mb-3">Oppure richiedi informazioni</div>
@@ -1132,7 +1137,7 @@
           <thead><tr><th class="${TH2}">Locale</th><th class="${TH2} text-right sm:w-44">Altezza</th><th class="${TH2} text-right sm:w-44">Superficie</th><th class="${TH2} text-center sm:w-28">In S.U.</th></tr></thead>
           <tbody>${f.locali.map(r => `<tr class="border-t border-line"><td class="py-2.5 px-2 sm:px-4 text-sm font-semibold text-ink">${r.nome}</td><td class="py-2.5 px-2 sm:px-4 ${N} text-muted">${r.h ? r.h + ' m' : '–'}</td><td class="py-2.5 px-2 sm:px-4 ${N} text-ink">${fmt(r.mq)} mq</td><td class="py-2.5 px-2 sm:px-4 text-sm text-center text-muted">${r.su ? 'sì' : 'no'}</td></tr>`).join('')}</tbody>
           <tfoot><tr class="bg-brand-tint border-t border-line"><td class="py-3 px-2 sm:px-4 text-sm font-semibold text-ink" colspan="2">S.U. · superficie utile</td><td class="py-3 px-2 sm:px-4 ${N} font-semibold text-brand">${f.su ? fmt(f.su) + ' mq' : '–'}</td><td></td></tr>
-          <tr class="bg-brand-tint border-t border-line"><td class="py-3 px-2 sm:px-4 text-sm font-semibold text-ink">S.C.V. · superficie commerciale vendibile</td><td class="py-3 px-2 sm:px-4 text-xs text-muted text-right lg:whitespace-nowrap">${f.balconi50 ? fmt(f.lorda) + ' mq + ' + fmt(f.balconi50) + ' mq (50% balconi)' : ''}</td><td class="py-3 px-2 sm:px-4 ${N} font-semibold text-brand">${fmt(f.scv)} mq</td><td></td></tr></tfoot>
+          <tr class="bg-brand-tint border-t border-line"><td class="py-3 px-2 sm:px-4 text-sm font-semibold text-ink" colspan="2">S.C.V. · superficie commerciale vendibile${f.balconi50 ? `<div class="text-xs font-normal text-muted">${fmt(f.lorda)} mq + ${fmt(f.balconi50)} mq (50% balconi)</div>` : ''}</td><td class="py-3 px-2 sm:px-4 ${N} font-semibold text-brand">${fmt(f.scv)} mq</td><td></td></tr></tfoot>
         </table></div></div>`).join('');
     }
 
@@ -1551,9 +1556,9 @@ function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFrac
       const rooms = units.filter(u => Array.isArray(u.locali) && u.locali.length).map(u => {
         let tot = 0;
         const rows = u.locali.map(([n, mq]) => { const ex = SU_EXCL_RE.test(n); if (!ex) tot += Number(mq) || 0; return `<div class="flex justify-between gap-2 py-1 border-b border-dashed border-line text-xs ${ex ? 'text-muted' : 'text-ink'}"><span>${n}${ex ? ' <span class="font-mono-tech text-[9px] uppercase bg-white border border-line px-1 ml-1">escluso S.U.</span>' : ''}</span><span class="font-mono-tech font-semibold whitespace-nowrap">${formatMq(mq)}</span></div>`; }).join('');
-        return `<div class="pt-3 flex flex-col"><div class="text-xs font-bold text-brand pb-1 mb-1 border-b border-line">${unitLabel(u)}</div><div class="mb-1.5">${rows}</div><div class="flex justify-between mt-auto px-2.5 py-1.5 bg-brand-tint border border-line text-xs font-bold text-brand"><span>S.U. ${unitLabel(u)} · somma dei locali</span><span class="font-mono-tech whitespace-nowrap">${formatMq(mqR(tot))}</span></div></div>`;
+        return `<div class="pt-3"><div class="text-xs font-bold text-brand pb-1 mb-1 border-b border-line">${unitLabel(u)}</div><div class="mb-1.5">${rows}</div><div class="flex justify-between px-2.5 py-1.5 bg-brand-tint border border-line text-xs font-bold text-brand"><span>S.U. ${unitLabel(u)} · somma dei locali</span><span class="font-mono-tech whitespace-nowrap">${formatMq(mqR(tot))}</span></div></div>`;
       }).join('');
-      return `<div class="px-4 py-3 border-t border-line">${head}<div class="grid grid-cols-1 md:grid-cols-2 gap-2"><div class="${box}"><div class="${lab}">S.C.V. · Commerciale</div><div class="text-xs font-semibold text-ink leading-relaxed grid gap-x-3" style="grid-template-columns:auto 1fr auto auto">${scv}</div></div><div class="${box}"><div class="${lab}">S.U. · Utile</div><div class="text-xs font-semibold text-ink leading-relaxed grid gap-x-3" style="grid-template-columns:1fr auto auto">${su}</div></div></div><div class="text-[11px] text-muted mt-2">Come si calcolano? <button onclick="openInfoModal('scv')" class="text-brand font-semibold hover:underline cursor-pointer">Specchietto S.C.V.</button> · <button onclick="openInfoModal('slp')" class="text-brand font-semibold hover:underline cursor-pointer">Specchietto S.U.</button></div>${rooms ? `<div class="text-xs font-bold text-ink mt-3">Superficie locali (mq)</div><div class="grid grid-cols-1 md:grid-cols-2 gap-x-8">${rooms}</div>` : ''}</div>`;
+      return `<div class="px-4 py-3 border-t border-line">${head}<div class="grid grid-cols-1 md:grid-cols-2 gap-2"><div class="${box}"><div class="${lab}">S.C.V. · Commerciale</div><div class="text-xs font-semibold text-ink leading-relaxed grid gap-x-3" style="grid-template-columns:auto 1fr auto auto">${scv}</div></div><div class="${box}"><div class="${lab}">S.U. · Utile</div><div class="text-xs font-semibold text-ink leading-relaxed grid gap-x-3" style="grid-template-columns:1fr auto auto">${su}</div></div></div><div class="text-[11px] text-muted mt-2">Come si calcolano? <button onclick="openInfoModal('scv')" class="text-brand font-semibold hover:underline cursor-pointer">Specchietto S.C.V.</button> · <button onclick="openInfoModal('slp')" class="text-brand font-semibold hover:underline cursor-pointer">Specchietto S.U.</button></div>${rooms ? `<div class="text-xs font-bold text-ink mt-3">Superficie locali (mq)</div><div class="cols2 cols2-md">${rooms}</div>` : ''}</div>`;
     }
 
     const TH = 'py-3 px-4 font-mono-tech text-[11px] uppercase tracking-wider text-muted font-semibold';
