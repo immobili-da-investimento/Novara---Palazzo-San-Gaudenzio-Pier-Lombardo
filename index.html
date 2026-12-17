@@ -379,9 +379,9 @@
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <div class="bento-card p-6 sm:p-8 bg-white">
           <div class="w-10 h-10 border border-line bg-pearl flex items-center justify-center text-brand mb-5"><i data-lucide="sun" class="w-5 h-5"></i></div>
-          <div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold mb-1">Luce & doppio affaccio</div>
+          <div class="font-mono-tech text-[11px] uppercase tracking-wider text-brand font-semibold mb-1">Luce & affacci</div>
           <h3 class="text-lg font-bold text-ink mb-3">Esposizione e luce naturale</h3>
-          <div class="space-y-3 text-sm text-muted leading-relaxed text-justify"><p>Lo sviluppo ad angolo e l'affaccio sui cortili interni accompagnano la luce naturale negli appartamenti:</p><ul class="list-disc pl-5 space-y-1.5 text-left" style="list-style:disc;padding-left:1.25rem"><li><strong class="text-ink">Fronte strada</strong> su Via San Gaudenzio, davanti alla Basilica</li><li><strong class="text-ink">Cortili interni</strong> privati, più riservati e silenziosi</li><li><strong class="text-ink">Ventilazione trasversale</strong> naturale negli appartamenti con doppio affaccio</li><li><strong class="text-ink">Soffitti alti</strong>, fino a 3,75 m al piano nobile, che amplificano la luce</li></ul><p>Ambienti luminosi e ariosi, piacevoli da vivere in ogni stagione.</p></div>
+          <div class="space-y-3 text-sm text-muted leading-relaxed text-justify"><p>Lo sviluppo ad angolo e l'affaccio sui cortili interni accompagnano la luce naturale negli appartamenti:</p><ul class="list-disc pl-5 space-y-1.5 text-left" style="list-style:disc;padding-left:1.25rem"><li><strong class="text-ink">Fronte strada</strong> su Via San Gaudenzio, davanti alla Basilica</li><li><strong class="text-ink">Cortili interni</strong> privati, più riservati e silenziosi</li><li><strong class="text-ink">Soffitti alti</strong>, fino a 3,75 m al piano nobile, che amplificano la luce</li></ul><p>Ambienti luminosi e ariosi, piacevoli da vivere in ogni stagione.</p></div>
         </div>
         <div class="bento-card p-6 sm:p-8 bg-white">
           <div class="w-10 h-10 border border-line bg-pearl flex items-center justify-center text-brand mb-5"><i data-lucide="sliders" class="w-5 h-5"></i></div>
@@ -660,7 +660,7 @@
       <div>
         <div class="font-mono-tech text-xs uppercase tracking-widest text-brand font-semibold mb-2">05 / Stato di Fatto, Situazione Locativa &amp; Proposta Progettuale</div>
         <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Dati & Metrature</h2>
-        <button type="button" onclick="downloadTablesPdf()" class="mt-4 inline-flex items-center gap-2 bg-brand hover:bg-brand-hover text-white text-sm font-semibold px-4 py-2.5 cursor-pointer"><i data-lucide="file-down" class="w-4 h-4"></i><span>Scarica tutte le tabelle (PDF)</span><span class="font-normal text-white/80 text-xs" id="tablesPdfInfo">· 16 pagine · previa accettazione dell'accordo di riservatezza</span></button>
+        <button type="button" onclick="downloadTablesPdf()" class="mt-4 inline-flex items-center gap-2 bg-brand hover:bg-brand-hover text-white text-sm font-semibold px-4 py-2.5 cursor-pointer"><i data-lucide="file-down" class="w-4 h-4"></i><span>Scarica tutte le tabelle (PDF)</span><span class="font-normal text-white/80 text-xs" id="tablesPdfInfo">· 22 pagine · previa accettazione dell'accordo di riservatezza</span></button>
       </div>
 
       <div class="mb-6">
@@ -685,7 +685,7 @@
             </table>
           </div>
         </div>
-        <div id="survey-floors" class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6"></div>
+        <div id="survey-floors" class="space-y-6 mt-6"></div>
       </div>
 
       <div id="dm-situazione-locativa" class="scroll-mt-20 pt-2"><h4 class="text-xl font-bold text-ink">Situazione locativa — contratto in essere e superfici ufficiali</h4></div>
@@ -997,7 +997,7 @@
       <h3 class="text-xl font-bold text-ink mb-2">Richiedi Dossier Completo & Info</h3>
       <p class="text-sm text-muted mb-6">Operazione di ristrutturazione e vendita a cura di <strong>DHOMET Immobiliare</strong> (info@dhomet.com · +39 011 0262860); progettazione a cura di <strong>CROTTI STP</strong> (bragacrotti@gmail.com · +39 349 3416640).</p>
       <button type="button" onclick="downloadDossierPdf()" class="w-full mb-6 inline-flex items-center justify-between gap-3 bg-brand hover:bg-brand-hover text-white px-4 py-3 transition-colors cursor-pointer text-left">
-        <span class="flex items-center gap-3"><i data-lucide="file-down" class="w-5 h-5 shrink-0"></i><span><span class="block text-sm font-semibold">Scarica il dossier (PDF)</span><span class="block text-[11px] text-white/80">Versione provvisoria · 68 pagine · previa accettazione dell'accordo di riservatezza</span></span></span>
+        <span class="flex items-center gap-3"><i data-lucide="file-down" class="w-5 h-5 shrink-0"></i><span><span class="block text-sm font-semibold">Scarica il dossier (PDF)</span><span class="block text-[11px] text-white/80">74 pagine · previa accettazione dell'accordo di riservatezza</span></span></span>
         <i data-lucide="arrow-down-to-line" class="w-4 h-4 shrink-0"></i>
       </button>
       <div class="font-mono-tech text-[11px] uppercase tracking-wider text-muted mb-3">Oppure richiedi informazioni</div>
@@ -1126,14 +1126,14 @@
       });
       body.innerHTML = html;
       document.getElementById('survey-foot').innerHTML = `<tr><td class="py-3 px-3" colspan="2">Totale rilievo (S.C.V. con balconi al 50%)</td><td class="py-3 px-3 text-right whitespace-nowrap">${fmt(tScv)} mq</td><td class="py-3 px-3 text-right whitespace-nowrap">${fmt(tSu)} mq</td></tr>`;
+      const N = 'font-mono-tech text-xs sm:text-sm text-right whitespace-nowrap'; const TH2 = TH.replace('px-4', 'px-2 sm:px-4').replace('tracking-wider', 'sm:tracking-wider');
       document.getElementById('survey-floors').innerHTML = EXISTING_SURVEY.map(f => `
-        <div class="bento-card bg-white overflow-hidden"><table class="w-full text-left border-collapse tech-table font-mono-tech text-xs">
-          <thead><tr class="repeat-head"><th colspan="4" class="p-4 bg-white border-b border-line"><h5 class="font-bold text-sm text-ink normal-case">Stato di fatto | ${BUILDINGS[f.building].label} | ${pianoShort(f.label)}</h5></th></tr>
-          <tr class="bg-pearl text-[11px] uppercase text-muted"><th class="py-2.5 px-3">Locale</th><th class="py-2.5 px-3 text-right">Altezza</th><th class="py-2.5 px-3 text-right">Superficie</th><th class="py-2.5 px-3 text-center">In S.U.</th></tr></thead>
-          <tbody class="text-ink">${f.locali.map(r => `<tr><td class="py-2 px-3">${r.nome}</td><td class="py-2 px-3 text-right">${r.h ? r.h + ' m' : '-'}</td><td class="py-2 px-3 text-right whitespace-nowrap">${fmt(r.mq)} mq</td><td class="py-2 px-3 text-center">${r.su ? 'sì' : 'no'}</td></tr>`).join('')}</tbody>
-          <tfoot class="bg-brand-tint font-semibold text-ink"><tr><td class="py-2.5 px-3" colspan="2">S.U. · superficie utile</td><td class="py-2.5 px-3 text-right whitespace-nowrap">${f.su ? fmt(f.su) + ' mq' : '-'}</td><td></td></tr>
-          <tr><td class="py-2.5 px-3" colspan="2">S.C.V. · superficie commerciale vendibile</td><td class="py-2.5 px-3 text-right whitespace-nowrap">${fmt(f.scv)} mq</td><td class="py-2.5 px-3 text-[10px] font-normal text-muted">${f.balconi50 ? fmt(f.lorda) + ' + ' + fmt(f.balconi50) + ' (50% balconi)' : ''}</td></tr></tfoot>
-        </table></div>`).join('');
+        <div class="bento-card overflow-hidden">${cardHead(`Stato di fatto | ${BUILDINGS[f.building].label} | ${pianoShort(f.label)}`, f.uso ? 'Uso attuale: ' + f.uso : '', BUILDINGS[f.building].label)}<div class="overflow-x-auto"><table class="w-full sm:min-w-[480px] text-left border-collapse">
+          <thead><tr><th class="${TH2}">Locale</th><th class="${TH2} text-right sm:w-44">Altezza</th><th class="${TH2} text-right sm:w-44">Superficie</th><th class="${TH2} text-center sm:w-28">In S.U.</th></tr></thead>
+          <tbody>${f.locali.map(r => `<tr class="border-t border-line"><td class="py-2.5 px-2 sm:px-4 text-sm font-semibold text-ink">${r.nome}</td><td class="py-2.5 px-2 sm:px-4 ${N} text-muted">${r.h ? r.h + ' m' : '–'}</td><td class="py-2.5 px-2 sm:px-4 ${N} text-ink">${fmt(r.mq)} mq</td><td class="py-2.5 px-2 sm:px-4 text-sm text-center text-muted">${r.su ? 'sì' : 'no'}</td></tr>`).join('')}</tbody>
+          <tfoot><tr class="bg-brand-tint border-t border-line"><td class="py-3 px-2 sm:px-4 text-sm font-semibold text-ink" colspan="2">S.U. · superficie utile</td><td class="py-3 px-2 sm:px-4 ${N} font-semibold text-brand">${f.su ? fmt(f.su) + ' mq' : '–'}</td><td></td></tr>
+          <tr class="bg-brand-tint border-t border-line"><td class="py-3 px-2 sm:px-4 text-sm font-semibold text-ink">S.C.V. · superficie commerciale vendibile</td><td class="py-3 px-2 sm:px-4 text-xs text-muted text-right lg:whitespace-nowrap">${f.balconi50 ? fmt(f.lorda) + ' mq + ' + fmt(f.balconi50) + ' mq (50% balconi)' : ''}</td><td class="py-3 px-2 sm:px-4 ${N} font-semibold text-brand">${fmt(f.scv)} mq</td><td></td></tr></tfoot>
+        </table></div></div>`).join('');
     }
 
     const BUILDINGS = {
@@ -1762,9 +1762,9 @@ function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFrac
       const floors = PROJECT_FLOORS.filter(f => summaryBuilding === 'ALL' || f.building === summaryBuilding);
       document.getElementById('summary-groups').innerHTML = floors.map(f => {
         const us = unitsOf(f.id); const t = totals(us); const has = us.length > 0;
-        const rows = has ? us.map(u => `<tr class="border-t border-line"><td class="py-3 px-4 font-semibold text-sm text-ink align-top">${u.name}</td><td class="py-3 px-4 text-xs text-muted leading-relaxed">${scvCompText(u)}</td><td class="py-3 px-4 text-right font-mono-tech text-sm whitespace-nowrap align-top">${formatMq(unitScv(u))}</td><td class="py-3 px-4 text-right font-mono-tech text-sm whitespace-nowrap">${formatMq(unitSlp(u))}</td></tr>`).join('')
+        const rows = has ? us.map(u => `<tr class="border-t border-line"><td class="py-3 px-3 sm:px-4 font-semibold text-sm text-ink sm:whitespace-nowrap">${unitLabel(u)}<div class="sm:hidden mt-0.5 text-[11px] font-normal text-muted leading-snug">${scvCompText(u)}</div></td><td class="hidden sm:table-cell py-3 px-4 text-[13px] text-muted lg:whitespace-nowrap">${scvCompText(u)}</td><td class="py-3 px-4 text-right font-mono-tech text-sm whitespace-nowrap">${formatMq(unitScv(u))}</td><td class="py-3 px-4 text-right font-mono-tech text-sm whitespace-nowrap">${formatMq(unitSlp(u))}</td></tr>`).join('')
           : `<tr class="border-t border-line"><td class="py-3 px-4 text-sm text-muted italic" colspan="2">${FLOOR_NOTES[f.id] ? FLOOR_NOTES[f.id][1] : 'Unità in definizione — dati dalle tavole di progetto'}</td><td class="py-3 px-4 text-right font-mono-tech text-sm text-muted">—</td><td class="py-3 px-4 text-right font-mono-tech text-sm text-muted">—</td></tr>`;
-        return `<div class="bento-card overflow-hidden">${cardHead(`Proposta progettuale | ${BUILDINGS[f.building].label} | ${pianoShort(f.label)}`, '', BUILDINGS[f.building].label)}<div class="overflow-x-auto"><table class="w-full min-w-[520px] text-left border-collapse"><thead><tr><th class="${TH} w-40">Appartamento</th><th class="${TH}">Composizione S.C.V.</th><th class="${TH} text-right w-44">S.C.V.</th><th class="${TH} text-right w-44">S.U.</th></tr></thead><tbody>${rows}</tbody><tfoot><tr class="bg-brand-tint border-t border-line"><td class="py-3 px-4 font-semibold text-sm text-ink" colspan="2">Totale complessivo</td><td class="py-3 px-4 text-right font-mono-tech text-sm font-semibold text-brand whitespace-nowrap">${mqOrDash(t.scv, has)}</td><td class="py-3 px-4 text-right font-mono-tech text-sm font-semibold text-brand whitespace-nowrap">${mqOrDash(t.slp, has)}</td></tr></tfoot></table></div></div>`;
+        return `<div class="bento-card overflow-hidden">${cardHead(`Proposta progettuale | ${BUILDINGS[f.building].label} | ${pianoShort(f.label)}`, '', BUILDINGS[f.building].label)}<div class="overflow-x-auto"><table class="w-full sm:min-w-[520px] text-left border-collapse"><thead><tr><th class="${TH} sm:w-44">Appartamento</th><th class="${TH} hidden sm:table-cell">Composizione S.C.V.</th><th class="${TH} text-right w-20 sm:w-32">S.C.V.</th><th class="${TH} text-right w-20 sm:w-32">S.U.</th></tr></thead><tbody>${rows}</tbody><tfoot><tr class="bg-brand-tint border-t border-line"><td class="py-3 px-4 font-semibold text-sm text-ink" colspan="2">Totale complessivo</td><td class="py-3 px-4 text-right font-mono-tech text-sm font-semibold text-brand whitespace-nowrap">${mqOrDash(t.scv, has)}</td><td class="py-3 px-4 text-right font-mono-tech text-sm font-semibold text-brand whitespace-nowrap">${mqOrDash(t.slp, has)}</td></tr></tfoot></table></div></div>`;
       }).join('');
     }
 
@@ -2214,7 +2214,7 @@ function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFrac
       document.body.appendChild(a); a.click(); document.body.removeChild(a);
     }
     function downloadDossierPdf() {
-      const a = document.createElement('a'); a.href = 'Dossier_Palazzo_San_Gaudenzio_provvisorio.pdf'; a.download = 'Dossier_Palazzo_San_Gaudenzio_provvisorio.pdf';
+      const a = document.createElement('a'); a.href = 'Dossier_Palazzo_San_Gaudenzio.pdf'; a.download = 'Dossier_Palazzo_San_Gaudenzio.pdf';
       document.body.appendChild(a); a.click(); document.body.removeChild(a);
     }
 
