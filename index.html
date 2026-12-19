@@ -688,7 +688,7 @@
         <div class="bento-card bg-white overflow-hidden">
           <div class="p-4 sm:p-5 border-b border-line bg-white">
             <h3 class="font-bold text-base text-ink">Superfici per piano</h3>
-            <p class="text-xs text-muted mt-1 text-justify">Superfici stimate da CROTTI STP sulle planimetrie dello stato di fatto, secondo i criteri di calcolo del sito (S.C.V. e S.U., arrotondate al metro quadro locale per locale). Sono dati tecnici stimati: non sostituiscono la consistenza ufficiale fornita dalla proprietà e riportata in fondo, nella situazione locativa, che ne resta il riferimento.</p>
+            <p class="text-xs text-muted mt-1 text-justify">Superfici stimate dalla CROTTI STP sulle planimetrie dello stato di fatto, secondo i criteri di calcolo del sito (S.C.V. e S.U., arrotondate al metro quadro locale per locale). Sono dati tecnici stimati: non sostituiscono la consistenza ufficiale fornita dalla proprietà e riportata in fondo, nella situazione locativa, che ne resta il riferimento.</p>
           </div>
           <div class="overflow-x-auto">
             <table class="w-full text-left border-collapse tech-table font-mono-tech text-xs">
@@ -1017,7 +1017,7 @@
       </button>
       <div class="font-mono-tech text-[11px] uppercase tracking-wider text-muted mb-3">Oppure richiedi informazioni</div>
       <form id="dossierForm" onsubmit="handleDossierSubmit(event)" class="space-y-4" novalidate>
-        <p class="text-sm text-muted">Compila il modulo per ricevere disponibilità, listino e planimetrie di interesse. La richiesta arriva direttamente a DHOMET (informazioni commerciali) o a CROTTI STP (informazioni tecniche).</p>
+        <p class="text-sm text-muted">Compila il modulo per ricevere disponibilità, listino e planimetrie di interesse. La richiesta arriva direttamente a DHOMET (informazioni commerciali) o alla CROTTI STP (informazioni tecniche).</p>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div><label class="block font-mono-tech text-[11px] uppercase text-muted mb-1">Nome *</label><input name="nome" type="text" required placeholder="Mario" autocomplete="given-name" class="w-full border border-line px-3 py-2 text-sm focus:outline-none focus:border-brand" /></div>
           <div><label class="block font-mono-tech text-[11px] uppercase text-muted mb-1">Cognome *</label><input name="cognome" type="text" required placeholder="Rossi" autocomplete="family-name" class="w-full border border-line px-3 py-2 text-sm focus:outline-none focus:border-brand" /></div>
@@ -1054,7 +1054,7 @@
       <div id="dossierSuccess" class="hidden py-6 text-center">
         <div class="w-12 h-12 bg-brand-tint text-brand border border-brand/30 flex items-center justify-center mx-auto mb-3"><i data-lucide="check" class="w-6 h-6"></i></div>
         <h4 id="dfOkTitle" class="font-bold text-lg text-ink mb-1">Richiesta inviata</h4>
-        <p id="dfOkText" class="text-sm text-muted mb-4">DHOMET Immobiliare e CROTTI STP ti invieranno il dossier completo al più presto.</p>
+        <p id="dfOkText" class="text-sm text-muted mb-4">DHOMET Immobiliare e la CROTTI STP ti invieranno il dossier completo al più presto.</p>
         <button onclick="closeDossierModal()" class="px-5 py-2 border border-ink text-sm font-semibold hover:bg-pearl cursor-pointer">Chiudi</button>
       </div>
     </div>
@@ -1148,6 +1148,8 @@
       });
       const T = Object.fromEntries(Object.keys(B[0]).map(k => [k, B[0][k] + B[1][k]]));
       const scarto = UFF - T.lorda - BALC_UFF - CORTILE - MANOVRA;
+      const BALC_DXF = 2 * T.sfBalc, CORTILI_DXF = 349;   // balconi interi e cortili misurati sul DXF dello stato di fatto
+      const LORDA_COMPL = Math.round(T.lorda + BALC_DXF + CORTILI_DXF);
       // tabelle: colonna evidenziata (hl) in verde, righe di totale (tot) in grassetto su fondo tenue
       const tab = (title, kick, heads, rows, o = {}) => {
         const hl = o.hl ?? heads.length - 2;
@@ -1158,13 +1160,14 @@
           <thead class="text-[10px] sm:text-[11px] uppercase"><tr class="bg-pearl text-muted border-b-2 border-brand"><th class="py-2 px-2 sm:px-4 text-left font-semibold">${heads[0]}</th>${heads.slice(1).map((h, i) => `<th class="py-2 px-2 sm:px-4 ${o.hleft ? 'text-left' : 'text-right'} font-semibold ${i === hl ? 'bg-brand-tint text-brand' : ''}">${h}</th>`).join('')}</tr></thead>
           <tbody class="text-ink">${rows.map(r => r.sec ? `<tr><td colspan="${heads.length}" class="pt-3 pb-1 px-2 sm:px-4 text-[10px] uppercase tracking-wider text-brand font-semibold">${r.sec}</td></tr>` :
             `<tr class="${r.tot ? 'border-t-2 border-ink bg-pearl font-bold' : 'border-t border-line'}"><td class="py-2 px-2 sm:px-4 ${r.tot ? '' : 'text-ink'}">${r.k}</td>${r.v.map((v, i) => `<td class="py-2 px-2 sm:px-4 ${o.hleft ? 'text-left' : 'text-right'} whitespace-nowrap ${i === hl ? 'bg-brand-tint text-brand font-bold' : ''}">${f(v)}${typeof v === 'string' || v == null || Math.round(v) === 0 ? '' : ' mq'}</td>`).join('')}</tr>`).join('')}</tbody>
-        </table></div>${o.foot ? `<p class="px-4 sm:px-5 py-3 border-t border-line text-xs text-muted text-justify">${o.foot}</p>` : ''}</div>`;
+        </table></div>${o.foot ? `<p class="px-4 sm:px-5 py-3.5 border-t border-line text-sm leading-relaxed text-ink/80">${o.foot}</p>` : ''}</div>`;
       };
       const HD = ['Superficie', 'Via San Gaudenzio', 'Via Pier Lombardo', 'Totale'];
       const rb = (k, g, tot) => ({ k, v: [g(B[0]), g(B[1]), g(T)], tot });
       const pct = Math.abs(scarto / UFF * 100).toLocaleString('it-IT', { maximumFractionDigits: 1 });
       const attuale = tab('Stato attuale', 'Riepilogo', HD, [
-        rb('Superficie lorda costruita', c => c.lorda), rb('Superficie commerciale vendibile', c => c.sfScv, 1), rb('Superficie utile', c => c.sfSu, 1)], { big: 1 });
+        rb('Superficie lorda costruita', c => c.lorda), rb('Superficie commerciale vendibile', c => c.sfScv, 1), rb('Superficie utile', c => c.sfSu, 1)], { big: 1,
+        foot: `I valori di questa tabella sono ricavati dalle tavole tecniche dello stato di fatto redatte dalla CROTTI STP sulla base dei disegni forniti. Sommando locali, balconi e cortili senza coefficienti, la superficie lorda complessiva risulta di circa <strong>${f(LORDA_COMPL)} mq</strong>. Il dato fornito dalla proprietà è di <strong>${f(UFF)} mq</strong>: lo riportiamo come ricevuto, senza conoscere il metodo con cui è stato calcolato. La differenza, di ${f(LORDA_COMPL - UFF)} mq (+${((LORDA_COMPL - UFF) / UFF * 100).toLocaleString('it-IT', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%), si spiega con differenze nelle misurazioni dei muri e con gli arrotondamenti dei locali, con i confini dei cortili e soprattutto con i balconi: le planimetrie fornite dalla proprietà non ne riportano alcuni che esistono, come quelli sul cortile al piano primo di Via San Gaudenzio, visibili nelle foto.` });
       const dScv = T.pScv - T.sfScv, pScvPct = Math.abs(dScv / T.sfScv * 100).toLocaleString('it-IT', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
       const progetto = tab('Progetto', 'Riepilogo', HD, [
         rb('Superficie lorda costruita', c => c.lorda), rb('Superficie commerciale vendibile', c => c.pScv, 1), rb('Superficie utile', c => c.pSu, 1)], { big: 1,
@@ -2077,7 +2080,7 @@ function formatMq(n) { return `${Number(n).toLocaleString('it-IT', { maximumFrac
       });
       btn.disabled = false;
       const okT = document.getElementById('dfOkTitle'), okP = document.getElementById('dfOkText');
-      if (res.ok) { okT.textContent = 'Richiesta inviata'; okP.textContent = (target === 'tecnico' ? 'CROTTI STP' : 'DHOMET') + ' ti risponderà al più presto.'; }
+      if (res.ok) { okT.textContent = 'Richiesta inviata'; okP.textContent = (target === 'tecnico' ? 'La CROTTI STP' : 'DHOMET') + ' ti risponderà al più presto.'; }
       else if (res.notConfigured) { okT.textContent = 'Accordo accettato'; okP.innerHTML = 'Ora puoi scaricare il dossier. L\'invio automatico della richiesta non è ancora attivo: per informazioni scrivi a <a href="mailto:info@dhomet.com" target="_blank" rel="noopener" class="text-brand font-semibold">DHOMET</a> (info@dhomet.com) o a <a href="mailto:bragacrotti@gmail.com" target="_blank" rel="noopener" class="text-brand font-semibold">CROTTI STP</a> (bragacrotti@gmail.com).'; }
       else { err.textContent = 'Invio non riuscito. Riprova tra poco o scrivi a info@dhomet.com.'; err.classList.remove('hidden'); return; }
       document.getElementById('dossierForm').classList.add('hidden');
